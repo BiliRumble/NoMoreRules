@@ -564,25 +564,6 @@ proxies:
       Host: itunes.apple.com
     path: /ws
     v2ray-http-upgrade: false
-- name: 12|🇯🇵 日本4|@ripaojiedian
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: EfNOl6-YAuW-WSg7Op-1YOqKZV9emIuLwH8YPhzc7ms
-    short-id: 772bef67
-  server: 172.105.197.24
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 81f4e114-5a60-41b5-9038-8d742380c84f
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: /ws
-    v2ray-http-upgrade: false
 - name: 12|🇸🇬 新加坡2|@ripaojiedian
   network: ws
   port: 443
@@ -621,33 +602,6 @@ proxies:
       Host: itunes.apple.com
     path: /ws
     v2ray-http-upgrade: false
-- name: 12|🇹🇼 台湾|@ripaojiedian
-  password: 2902c46c8493
-  port: 443
-  server: rtifgjdr.df6h451rh.xin
-  skip-cert-verify: true
-  sni: docs.microsoft.com
-  type: anytls
-  udp: true
-- name: 12|🇺🇸 美国2|@ripaojiedian
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: f9D1ZzG6vP1HgjCaCIutbykWkab8VEDuitwuwaeuBgY
-    short-id: 4206512a
-  server: 172.233.142.149
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 61e3954d-0d66-4b69-b6cd-9b4fc2352303
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: /ws
-    v2ray-http-upgrade: false
 - name: 12|🇸🇬 新加坡|@ripaojiedian
   network: ws
   port: 443
@@ -662,6 +616,25 @@ proxies:
   type: vless
   udp: true
   uuid: 87ff88cc-5c1f-4f46-86b8-c43f55b71dd2
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: /ws
+    v2ray-http-upgrade: false
+- name: 12|🇺🇸 美国2|@ripaojiedian
+  network: ws
+  port: 443
+  reality-opts:
+    public-key: f9D1ZzG6vP1HgjCaCIutbykWkab8VEDuitwuwaeuBgY
+    short-id: 4206512a
+  server: 172.233.142.149
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 61e3954d-0d66-4b69-b6cd-9b4fc2352303
   ws-opts:
     headers:
       Host: itunes.apple.com
@@ -688,35 +661,74 @@ proxies:
     v2ray-http-upgrade: false
 - name: 12|🇭🇰 香港|@ripaojiedian
   network: ws
-  port: 1891
-  server: 216.236.51.44
-  servername: senflarelink-node-71i.pages.dev
+  port: 8443
+  server: 43.255.156.18
+  servername: senflarelink-node-8f0f7s.pages.dev
   skip-cert-verify: true
   tfo: false
   tls: true
   type: vless
   udp: true
-  uuid: e9923122-5d88-43f1-8548-5771d7750ef5
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
   ws-opts:
     headers:
-      Host: senflarelink-node-71i.pages.dev
+      Host: senflarelink-node-8f0f7s.pages.dev
+    path: /
+    v2ray-http-upgrade: false
+- name: 12|TG|@ripaojiedian
+  network: ws
+  port: 443
+  server: 39.109.56.83
+  servername: senflarelink-node-tzwzqq.pages.dev
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  ws-opts:
+    headers:
+      Host: senflarelink-node-tzwzqq.pages.dev
     path: /
     v2ray-http-upgrade: false
 - flow: xtls-rprx-vision
-  name: 12|🇭🇰 香港3|@ripaojiedian
+  name: 12,13|香港3|@ripaojiedian
   network: tcp
-  port: 28418
+  port: 443
   reality-opts:
-    public-key: mfxE6lW_fuPZKWtrySdTx9HOh0vtX3-7aMiYDCh2YCA
-    short-id: ddd21e20
-  server: 38.207.172.59
-  servername: op.gg
+    public-key: JZmMksHj7k4gItNqXK-VD7-AJFk7t_JbJiBfOC5ZiTg
+    short-id: ffd2b2c83602c884
+  server: 107.149.82.48
+  servername: www.17173.com
   skip-cert-verify: true
   tfo: false
-  tls: true
+  tls: false
   type: vless
   udp: true
-  uuid: e6552569-97ce-430c-a324-53ad1c546e05
+  uuid: 9bed887b-155e-4730-b9a3-9cc7528a3c86
+- name: 12|🇹🇼 台湾|@ripaojiedian
+  password: 0324fbc29561
+  port: 443
+  server: mfjh645drfj1dr6j5.df6h451rh.xin
+  skip-cert-verify: true
+  sni: px.ads.linkedin.com
+  type: anytls
+  udp: true
+- flow: xtls-rprx-vision
+  name: 12,13|美国3|@ripaojiedian
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: -qa2Za31RKcgj6UhFXJAycyZlgZv1MTk813TKCajSnU
+    short-id: 757dc37bbfc27a79
+  server: 137.175.6.15
+  servername: www.apple.com
+  skip-cert-verify: true
+  tfo: false
+  tls: false
+  type: vless
+  udp: true
+  uuid: 2ff1811e-b948-43c4-8f43-2f0f004ced75
 - flow: ''
   name: 13|日本3|@ripaojiedian
   network: ws
@@ -891,30 +903,17 @@ proxies:
       Host: senflarelink-node-8f0f7s.pages.dev
     path: '%2F'
 - flow: ''
-  name: 13|韩国|@ripaojiedian
-  network: ws
-  port: 8443
-  server: 140.245.78.119
-  servername: senflarelink-node-4ov84o.pages.dev
-  tls: true
-  type: vless
-  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
-  ws-opts:
-    headers:
-      Host: senflarelink-node-4ov84o.pages.dev
-    path: '%2F'
-- flow: ''
-  name: 13|TG频道|@ripaojiedian
+  name: '13|TG|@ripaojiedian #1'
   network: ws
   port: 443
-  server: 172.64.148.69
-  servername: senflarelink-node-h4pioc.pages.dev
+  server: 39.109.56.83
+  servername: senflarelink-node-tzwzqq.pages.dev
   tls: true
   type: vless
   uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
   ws-opts:
     headers:
-      Host: senflarelink-node-h4pioc.pages.dev
+      Host: senflarelink-node-tzwzqq.pages.dev
     path: '%2F'
 - name: 14|BE_speednode_0001
   port: 443
