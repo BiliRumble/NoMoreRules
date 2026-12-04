@@ -1,4 +1,4 @@
-# Update: 2026-12-03 09:14
+# Update: 2026-12-04 11:41
 allow-lan: false
 dns:
   enable: true
@@ -18,23 +18,7 @@ log-level: warning
 mixed-port: 7890
 mode: rule
 proxies:
-- name: 9|🇸🇪29@exclavevpn
-  password: 6345ee32-7b62-4584-902d-07cfe588a02e
-  port: 8443
-  server: 213.165.32.210
-  skip-cert-verify: true
-  sni: se-213-165-32-210.sslip.io
-  tls: false
-  type: hysteria2
-- name: 9|🇪 29@exclavevpn
-  password: 6345ee32-7b62-4584-902d-07cfe588a02e
-  port: 25232
-  server: es2b.h1cloud.club
-  skip-cert-verify: true
-  sni: 03e488t.es9.h1clayd.click
-  tls: false
-  type: hysteria2
-- name: '9,10|@OutlineReleasedKey #4'
+- name: '9,10|@OutlineReleasedKey #3'
   password: 89a4df1a-9b59-42e9-8dea-f859b0161d29
   port: 443
   server: 94.183.170.54
@@ -42,7 +26,7 @@ proxies:
   sni: w2y31bt.codyone.ru
   tls: false
   type: hysteria2
-- name: 9|🇩🇪 1@exclavevpn
+- name: 9|🇪 1@exclavevpn
   password: 89a4df1a-9b59-42e9-8dea-f859b0161d29
   port: 443
   server: node.codyplus.app
@@ -50,17 +34,7 @@ proxies:
   sni: node.unlocknet.store
   tls: false
   type: hysteria2
-- name: '9,10|@ConfigV2RayNG '
-  obfs: salamander
-  obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
-  password: eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ
-  port: 5010
-  server: 152.32.254.68
-  skip-cert-verify: false
-  sni: nas.aizhzo.com
-  tls: false
-  type: hysteria2
-- name: 9|🇸139909 | ⚡️Telegram = t.me/SO...
+- name: 9|139909 | Telegram = t.me/SOSke...
   password: qQe1z5kU8kN6SlKnDt9Ru3Qp
   port: 443
   server: 54.213.89.22
@@ -74,6 +48,12 @@ proxies:
   server: 171.22.183.158
   skip-cert-verify: false
   sni: 171.22.183.158
+  tls: false
+  type: hysteria2
+- name: 10|@VPsave
+  password: 04920673-035c-410d-94e4-5b1469d3fb6f
+  port: 42848
+  server: 91.211.27.231
   tls: false
   type: hysteria2
 - name: '10|Channel : @Daily_Configs'
@@ -111,13 +91,6 @@ proxies:
   sni: dash.mahdighofran.xyz
   tls: false
   type: hysteria2
-- name: 10|236215 | Telegram = t.me/SOSke...
-  password: 7259cc2ebd655fcbe31fad663c4837359d509c6c21c5b58f37a7738239e3bae3
-  port: 31443
-  server: 104.105.78.199
-  skip-cert-verify: false
-  tls: false
-  type: hysteria2
 - alpn:
   - h3
   name: 10|@mehrosaboran
@@ -130,7 +103,7 @@ proxies:
   sni: 216.73.157.142
   tls: false
   type: hysteria2
-- name: 10|@appsooner ا ا ️
+- name: '10|@appsooner ا ا '
   obfs: salamander
   obfs-password: qrl-03E8Q6JaUlAkOPHXQBwN
   password: 74bec046f0004aa5bc280ecc4ab50465
@@ -140,7 +113,7 @@ proxies:
   sni: 216.73.157.142
   tls: false
   type: hysteria2
-- name: 10|214601 | ⚡️Telegram = t.me/v2r...
+- name: 10|214601 | ️Telegram = t.me/v2ra...
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   port: 443
   server: 18.143.176.12
@@ -163,22 +136,22 @@ proxies:
   sni: der.substituteme.space
   tls: false
   type: hysteria2
-- name: '10|@OutlineReleasedKey #3'
-  password: 87bb2ac4-b7a1-0001-b11d-2107709ea6cb
-  port: 443
-  server: 136.148.83.69
-  skip-cert-verify: true
-  sni: szqbx-ru-77dc.my-fade.cloud
-  tls: false
-  type: hysteria2
-- name: '10|@OutlineReleasedKey #5'
+- name: '10|@OutlineReleasedKey #4'
   password: 8ea3b839-a364-4402-992d-aa6b5d3d2166
   port: 4444
   server: 48.102.214.173
   sni: fl1.edgeport.cloud
   tls: false
   type: hysteria2
-- name: '10|@vasl_bashim #1'
+- name: 10|33@oneclickvpnkeys
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: 128.254.186.146
+  skip-cert-verify: true
+  sni: 'off'
+  tls: false
+  type: hysteria2
+- name: '10|@OutlineReleasedKey #5'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
   server: 128.254.186.38
@@ -186,16 +159,9 @@ proxies:
   sni: mother-earth.fyi
   tls: false
   type: hysteria2
-- name: '10|@OutlineReleasedKey #6'
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  port: 13337
-  server: 128.254.186.57
-  sni: mother-earth.fyi
-  tls: false
-  type: hysteria2
 - alpn:
   - h3
-  name: '10|@OutlineReleasedKey #7'
+  name: '10|@OutlineReleasedKey #6'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
   server: uk-tube-01.stre4m.net
@@ -203,7 +169,7 @@ proxies:
   sni: mother-earth.fyi
   tls: false
   type: hysteria2
-- name: '10|@OutlineReleasedKey #8'
+- name: '10|@OutlineReleasedKey #7'
   password: Cqx5aT9Zux
   port: 54706
   server: 185.200.199.179
@@ -280,6 +246,13 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
+- name: '10|@VPsave #1'
+  password: aed1cc24-351d-11ef-ba52-f23c9164ca5d
+  port: 443
+  server: 00cd2fb5-tpneo0-u6diit-1rfon.hk3.hyhuawei.com
+  sni: 00cd2fb5-tpneo0-u6diit-1rfon.hk3.hyhuawei.com
+  tls: false
+  type: hysteria2
 - name: 10|@KAFING_2
   obfs: salamander
   obfs-password: '@JavidnamanIran-Javid-SHAH-KingRezaPahlavi'
@@ -300,22 +273,44 @@ proxies:
   sni: api.kermanshahi.org
   tls: false
   type: hysteria2
-- name: '10|@OutlineReleasedKey #9'
+- name: 10|39@oneclickvpnkeys
+  password: b84969fc-0d7d-428e-ac67-68feccfa2559
+  port: 8443
+  server: 92.242.165.141
+  sni: speedtestmark.com
+  tls: false
+  type: hysteria2
+- name: '10|@OutlineReleasedKey #8'
   password: d4ca9415f0eac7897472e1e5b86d2e96
   port: 443
   server: promo.betust.net
   skip-cert-verify: true
   tls: false
   type: hysteria2
-- name: 10|236214 | ⚡️Telegram = t.me/SOS...
-  password: f8f87f99e9b828f9312359debb1a8f6e0d326e08d59c0661774a1603b822d98e
-  port: 31443
-  server: 172.238.255.24
+- name: '10|@ConfigV2RayNG '
+  obfs: salamander
+  obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
+  password: eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ
+  port: 5010
+  server: 152.32.254.68
   skip-cert-verify: false
+  sni: nas.aizhzo.com
+  tls: false
+  type: hysteria2
+- alpn:
+  - h3
+  - h2
+  - http/1.1
+  name: '10|@VPsave #2'
+  password: ePPsH1bMFD
+  port: 50541
+  server: 23.141.172.229
+  skip-cert-verify: true
+  sni: is1-ssl.mzstatic.com
   tls: false
   type: hysteria2
 - fingerprint: chrome
-  name: '10|@OutlineReleasedKey #10'
+  name: '10|@OutlineReleasedKey #9'
   password: fb721937-6284-4892-9cbd-c3ba2cb66b4a
   port: 443
   server: 5.35.89.180
@@ -328,18 +323,6 @@ proxies:
   server: 152.234.218.196
   skip-cert-verify: false
   sni: media.embrofree.org
-  tls: false
-  type: hysteria2
-- alpn:
-  - h3
-  name: 10|@MigMigVPNSHOP
-  obfs: salamander
-  obfs-password: 4cti8h1yscdte7jk
-  password: lnka8ow0rcib39r1
-  port: 8080
-  server: 185.94.180.102
-  skip-cert-verify: false
-  sni: 204.10.192.224
   tls: false
   type: hysteria2
 - name: '10|@confiig_hub #1'
@@ -991,99 +974,97 @@ proxy-groups:
 - interval: 300
   name: ♻ 自动选择
   proxies: &id001
-  - '10|Telegram@vpnjey #1'
-  - 10|@OutlineReleasedKey
-  - 12|🇹🇼 台湾3|@ripaojiedian
-  - '10|Channel : @Daily_Configs'
-  - 10|@KAFING_2
-  - 12|🇯🇵 日本3|@ripaojiedian
-  - '10|@OutlineReleasedKey #6'
-  - '10|Telegram@vpnjey #15'
-  - 12|🇹🇼 台湾2|@ripaojiedian
-  - 14|US_speednode_0027
-  - 14|IE_speednode_0009
-  - 13|日本4|@ripaojiedian
-  - '10|@vasl_bashim #2'
-  - 12|🇺🇸 美国2|@ripaojiedian
-  - 14|NL_speednode_0017
-  - '10|Telegram@vpnjey #9'
-  - 14|NN_speednode_0023
-  - 14|NL_speednode_0020
-  - 14|IE_speednode_0010
-  - 12|🇺🇸 美国4|@ripaojiedian
-  - 10|@MigMigVPNSHOP
-  - 14|BE_speednode_0001
-  - 12,13|台湾4|@ripaojiedian
-  - 13|日本2|@ripaojiedian
-  - 13|美国1|@ripaojiedian
-  - 9|🇸🇪29@exclavevpn
-  - 10|Telegram:@v2rayng3
-  - 12,13|香港3|@ripaojiedian
-  - 9|🇩🇪 1@exclavevpn
-  - 13|美国3|@ripaojiedian
-  - 10|@v2ray_phoenix
-  - '10|@OutlineReleasedKey #9'
-  - 14|DK_speednode_0004
-  - '10|Telegram@vpnjey #5'
   - 13|美国2|@ripaojiedian
-  - 12|🇯🇵 日本4|@ripaojiedian
-  - '10|@OutlineReleasedKey #8'
-  - 12|🇭🇰 香港2|@ripaojiedian
-  - '10|@OutlineReleasedKey #3'
-  - 10|@vasl_bashim
-  - '10|@OutlineReleasedKey #5'
-  - 14|BR_speednode_0002
+  - 14|IE_speednode_0010
+  - 13|美国4|@ripaojiedian
+  - 10|+@Azarakhsh_Proxy+
+  - '10|@vasl_bashim #2'
+  - 14|FR_speednode_0007
+  - 14|NN_speednode_0023
+  - 14|NL_speednode_0019
+  - '10|@OutlineReleasedKey #4'
+  - '10|@OutlineReleasedKey #9'
+  - 12|🇺🇸 美国4|@ripaojiedian
+  - '10|@VPsave #1'
+  - '10|@OutlineReleasedKey #7'
+  - 12|🇯🇵 日本2|@ripaojiedian
+  - '10|@appsooner ا ا '
   - 14|NL_speednode_0014
   - 12|🇺🇸 美国3|@ripaojiedian
-  - '10|Telegram@vpnjey #13'
-  - '10|Telegram@vpnjey #3'
-  - 14|NL_speednode_0016
-  - 12,13|新加坡|@ripaojiedian
-  - '10|@OutlineReleasedKey #1'
   - 12,13|日本1|@ripaojiedian
-  - 12,13|韩国|@ripaojiedian
-  - 10|+@Azarakhsh_Proxy+
-  - '10|Telegram@vpnjey #11'
-  - '10|Telegram@vpnjey #7'
-  - 12,13|香港1|@ripaojiedian
-  - '10|@confiig_hub #1'
-  - 14|NL_speednode_0022
-  - 12|🇮🇹 意大利2|@ripaojiedian
-  - 10|Telegram@vpnjey
+  - 13|美国1|@ripaojiedian
   - '10|Telegram@vpnjey #2'
-  - 9|🇪 29@exclavevpn
-  - 12,13|日本|@ripaojiedian
-  - 10|@mehrosaboran
-  - 12|🇺🇸 美国1|@ripaojiedian
-  - '10|@vasl_bashim #1'
-  - '10|@OutlineReleasedKey #7'
-  - 14|DK_speednode_0006
-  - 12|🇮🇹 意大利|@ripaojiedian
-  - '9,10|@ConfigV2RayNG '
-  - 14|RO_speednode_0024
-  - 10|@appsooner ا ا ️
-  - '9,10|@OutlineReleasedKey #4'
-  - '10|@KAFING_2 #2'
-  - 10|236214 | ⚡️Telegram = t.me/SOS...
-  - 13|日本3|@ripaojiedian
-  - '10|@OutlineReleasedKey #2'
-  - 14|NL_speednode_0015
-  - 10|214601 | ⚡️Telegram = t.me/v2r...
-  - 14|NL_speednode_0021
-  - 12|🇯🇵 日本2|@ripaojiedian
-  - '10|Telegram@vpnjey #16'
-  - 14|FR_speednode_0007
-  - 14|NL_speednode_0019
-  - 14|GB_speednode_0008
-  - 14|NL_speednode_0018
-  - 12|🇹🇼 台湾|@ripaojiedian
-  - 14|TW_speednode_0026
-  - 10|236215 | Telegram = t.me/SOSke...
-  - 9|🇸139909 | ⚡️Telegram = t.me/SO...
-  - '10|@OutlineReleasedKey #10'
+  - 12,13|韩国|@ripaojiedian
   - 14|DK_speednode_0005
+  - '10|Telegram@vpnjey #13'
+  - '10|Telegram@vpnjey #15'
+  - '10|Telegram@vpnjey #16'
+  - 10|@KAFING_2
+  - '10|Telegram@vpnjey #7'
+  - '10|@OutlineReleasedKey #8'
+  - '10|Telegram@vpnjey #11'
+  - 12|🇮🇹 意大利|@ripaojiedian
+  - 12|🇯🇵 日本4|@ripaojiedian
+  - 14|NL_speednode_0015
+  - 10|Telegram@vpnjey
+  - 14|BR_speednode_0002
+  - 14|NL_speednode_0017
+  - 12|🇺🇸 美国2|@ripaojiedian
+  - '10|@OutlineReleasedKey #2'
+  - 14|NL_speednode_0020
+  - '10|Telegram@vpnjey #1'
+  - '10|@confiig_hub #1'
+  - 12,13|香港3|@ripaojiedian
+  - 14|RO_speednode_0024
+  - 12,13|新加坡|@ripaojiedian
+  - 13|日本3|@ripaojiedian
+  - 14|BE_speednode_0001
+  - 14|NL_speednode_0021
+  - 13|日本2|@ripaojiedian
+  - 12,13|台湾4|@ripaojiedian
+  - 14|NL_speednode_0018
+  - 12,13|日本|@ripaojiedian
+  - '10|Telegram@vpnjey #3'
+  - '10|@VPsave #2'
+  - '10|Channel : @Daily_Configs'
+  - '10|@OutlineReleasedKey #1'
+  - 12|🇹🇼 台湾|@ripaojiedian
+  - 12|🇺🇸 美国1|@ripaojiedian
+  - 14|NL_speednode_0016
+  - '10|@KAFING_2 #2'
+  - 12|🇯🇵 日本3|@ripaojiedian
+  - 10|@VPsave
+  - 14|IE_speednode_0009
+  - 12,13|香港1|@ripaojiedian
+  - 10|@vasl_bashim
+  - '10|@OutlineReleasedKey #5'
+  - 10|@mehrosaboran
+  - 14|US_speednode_0027
+  - 12|🇹🇼 台湾2|@ripaojiedian
+  - 9|139909 | Telegram = t.me/SOSke...
+  - 12|🇭🇰 香港2|@ripaojiedian
+  - 13|美国3|@ripaojiedian
+  - '9,10|@OutlineReleasedKey #3'
+  - 12|🇹🇼 台湾3|@ripaojiedian
+  - 14|TW_speednode_0026
+  - 10|@OutlineReleasedKey
+  - '10|@ConfigV2RayNG '
+  - '10|Telegram@vpnjey #5'
+  - 10|39@oneclickvpnkeys
+  - 12|🇮🇹 意大利2|@ripaojiedian
+  - 10|214601 | ️Telegram = t.me/v2ra...
+  - 14|DK_speednode_0006
+  - 14|GB_speednode_0008
+  - 10|Telegram:@v2rayng3
+  - 10|33@oneclickvpnkeys
   - 14|DE_speednode_0003
-  - 13|美国4|@ripaojiedian
+  - 14|NL_speednode_0022
+  - 9|🇪 1@exclavevpn
+  - '10|@OutlineReleasedKey #6'
+  - 14|DK_speednode_0004
+  - 10|@v2ray_phoenix
+  - 13|日本4|@ripaojiedian
+  - '10|Telegram@vpnjey #9'
   type: fallback
   url: https://www.google.com/
 - interval: 300
@@ -1204,7 +1185,6 @@ proxy-groups:
   type: select
 - name: 🇩🇪 德国
   proxies:
-  - 9|🇩🇪 1@exclavevpn
   - 14|DE_speednode_0003
   type: select
 rules:
