@@ -1,4 +1,4 @@
-# Update: 2026-12-07 06:08
+# Update: 2026-12-07 13:02
 allow-lan: false
 dns:
   enable: true
@@ -634,170 +634,61 @@ proxies:
       Host: itunes.apple.com
     path: /ws
     v2ray-http-upgrade: false
-- flow: xtls-rprx-vision
-  name: 12,13|香港|@ripaojiedian
-  network: tcp
+- name: 12|🇩🇪 德国|@ripaojiedian
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   port: 443
-  reality-opts:
-    public-key: Nt_InxIol1BtTXG8wLPCwITwkLJmNGCguzhp8H6omm0
-    short-id: f31ed813a822380e
-  server: 103.103.245.195
-  servername: www.vollcloud.com
+  server: de004.fjolskylduoryggisverndar.com
   skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
+  sni: de004.fjolskylduoryggisverndar.com
+  type: anytls
   udp: true
-  uuid: 0f5e46f5-195b-4c70-b04d-b2471d715d9b
-- flow: xtls-rprx-vision
-  name: 12,13|台湾1|@ripaojiedian
-  network: tcp
+- name: 12|🇬🇧 英国|@ripaojiedian
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   port: 443
-  reality-opts:
-    public-key: WbqaGptiDyTNTNIcYaezOCmmSJfli9mWY6hs30t-yz8
-    short-id: dd15c2dcc096ae67
-  server: sky2.tw.fastline0927.com
-  servername: www.apple.com
+  server: gb002.fjolskylduoryggisverndar.com
   skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
+  sni: gb002.fjolskylduoryggisverndar.com
+  type: anytls
   udp: true
-  uuid: fcfa5730-09b4-4d98-bb4b-86cbe9d73d48
-- flow: xtls-rprx-vision
-  name: 12,13|台湾5|@ripaojiedian
-  network: tcp
+- name: 12|🇬🇧 英国2|@ripaojiedian
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   port: 443
-  reality-opts:
-    public-key: YtwDx6ADPfWS2nZ4rfOyhAviKvPhZH5O2znWd-wW-XY
-    short-id: dabd7ab0701e8e66
-  server: xw1.tw.fastline0927.com
-  servername: www.hdtou.com
+  server: gb011.fjolskylduoryggisverndar.com
   skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
+  sni: gb011.fjolskylduoryggisverndar.com
+  type: anytls
   udp: true
-  uuid: 9770c2ad-b14d-4830-87fd-6032331fdab9
-- auth: kmFFq58o-3S3CApfRMdeNjnA
-  name: 12,13|台湾4|@ripaojiedian
-  password: kmFFq58o-3S3CApfRMdeNjnA
+- name: 12|🇸🇬 新加坡|@ripaojiedian
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   port: 443
-  server: sky2.tw.fastline0927.com
+  server: sg001.fjolskylduoryggisverndar.com
   skip-cert-verify: true
-  sni: sky2.tw.fastline0927.com
-  tls: false
-  type: hysteria2
+  sni: sg001.fjolskylduoryggisverndar.com
+  type: anytls
   udp: true
-- flow: xtls-rprx-vision
-  name: 12,13|台湾6|@ripaojiedian
-  network: tcp
+- name: 12|🇺🇸 美国2|@ripaojiedian
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   port: 443
-  reality-opts:
-    public-key: ildWsvggGwooyfw00t-m-sDbYorhHKZ7ZMFfpPHfxnA
-    short-id: 6421c05faa2eddd7
-  server: se1.tw.fastline0927.com
-  servername: www.apple.com
+  server: us014.fjolskylduoryggisverndar.com
   skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
+  sni: us014.fjolskylduoryggisverndar.com
+  type: anytls
   udp: true
-  uuid: 9a5548a6-411f-40b0-884f-546e30771741
-- auth: VY9hhRzFmJB5-lsWGx7BZwop
-  name: 12,13|台湾7|@ripaojiedian
-  password: VY9hhRzFmJB5-lsWGx7BZwop
+- name: 12|🇺🇸 美国|@ripaojiedian
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   port: 443
-  server: se1.tw.fastline0927.com
+  server: us010.fjolskylduoryggisverndar.com
   skip-cert-verify: true
-  sni: se1.tw.fastline0927.com
-  tls: false
-  type: hysteria2
+  sni: us010.fjolskylduoryggisverndar.com
+  type: anytls
   udp: true
-- flow: xtls-rprx-vision
-  name: 12,13|台湾8|@ripaojiedian
-  network: tcp
+- name: 12|🇭🇰 香港|@ripaojiedian
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   port: 443
-  reality-opts:
-    public-key: 4OC3KaKmVLLb1opkA9C0HdcATtIJlYy_VQlkCMm0eVc
-    short-id: 7dfc093ffd580612
-  server: xw600.tw.fastinterbf.com
-  servername: www.apple.com
+  server: hk002.fjolskylduoryggisverndar.com
   skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: f3d6326a-795c-4cd7-bd2a-13ef05ec93a3
-- auth: APvw2anQUzbMc2SW8xa4dlyC
-  name: 12,13|台湾9|@ripaojiedian
-  password: APvw2anQUzbMc2SW8xa4dlyC
-  port: 443
-  server: xw600.tw.fastinterbf.com
-  skip-cert-verify: true
-  sni: xw600.tw.fastinterbf.com
-  tls: false
-  type: hysteria2
-  udp: true
-- auth: Bo9mapZ4CC6Xb4JQyWIWsyoF
-  name: 12,13|美国2|@ripaojiedian
-  password: Bo9mapZ4CC6Xb4JQyWIWsyoF
-  port: 443
-  server: ra1.us.fastinterbf.com
-  skip-cert-verify: true
-  sni: ra1.us.fastinterbf.com
-  tls: false
-  type: hysteria2
-  udp: true
-- flow: xtls-rprx-vision
-  name: 12,13|马来西亚|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: xHQGSWfxnwfQpiFfGcdj57iLNLx8E-DqLrx7RQ9uaFI
-    short-id: 7a42cb565ee4630a
-  server: 156.59.62.115
-  servername: www.apple.com
-  skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: 5deae1c9-3e07-49ad-b71c-41bcd526796d
-- auth: N1_cT1DWTo8QV5q0GckpOynd
-  name: 12,13|马来西亚2|@ripaojiedian
-  password: N1_cT1DWTo8QV5q0GckpOynd
-  port: 443
-  server: 156.59.62.115
-  skip-cert-verify: true
-  sni: my.zen.fastline0927.com
-  tls: false
-  type: hysteria2
-  udp: true
-- flow: xtls-rprx-vision
-  name: 12,13|韩国|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: hEQvdFmBWO9brCiQRp9qxS493ak_AxvUiAbThukwY1M
-    short-id: eae565feb749662c
-  server: se1.kr.fastline0927.com
-  servername: www.apple.com
-  skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: 4f2a8d29-99ad-4775-a7a5-10f56a70414b
-- auth: N9kW-AdFjlHU9gmKKqGa0bxN
-  name: 12,13|韩国2|@ripaojiedian
-  password: N9kW-AdFjlHU9gmKKqGa0bxN
-  port: 443
-  server: se1.kr.fastline0927.com
-  skip-cert-verify: true
-  sni: se1.kr.fastline0927.com
-  tls: false
-  type: hysteria2
+  sni: hk002.fjolskylduoryggisverndar.com
+  type: anytls
   udp: true
 - flow: ''
   name: 13|日本3|@ripaojiedian
@@ -1073,110 +964,104 @@ proxy-groups:
   name: ♻ 自动选择
   proxies: &id001
   - 14|BE_speednode_0001
-  - 10|@vpnbaz
-  - '10|Telegram@vpnjey #15'
-  - 14|DK_speednode_0005
-  - 14|GB_speednode_0008
-  - 9,10|@V2rayNGVPN > کان رایگان
-  - 10|🚹37@oneclickvpnkeys
-  - 12,13|美国2|@ripaojiedian
-  - 14|IE_speednode_0009
-  - '10|@vasl_bashim #1'
-  - 10|+@Azarakhsh_Proxy+
-  - '10|Telegram@vpnjey #5'
-  - 12,13|台湾1|@ripaojiedian
-  - 10|🚹62@oneclickvpnkeys
-  - 12,13|台湾7|@ripaojiedian
-  - 10|🚹97@v2ray_configs_pools
-  - 12,13|韩国2|@ripaojiedian
-  - 14|NL_speednode_0020
-  - 12|🇯🇵 日本4|@ripaojiedian
-  - 10|Telegram@vpnjey
-  - 10|✅97@oneclickvpnkeys
-  - 13|美国1|@ripaojiedian
-  - 12,13|台湾6|@ripaojiedian
-  - 13|美国3|@ripaojiedian
-  - 14|NL_speednode_0018
-  - 14|US_speednode_0027
-  - 12|🇭🇰 香港2|@ripaojiedian
-  - '10|Telegram@vpnjey #3'
-  - 12|🇺🇸 美国3|@ripaojiedian
-  - 14|NL_speednode_0015
-  - 10|✅8@oneclickvpnkeys
-  - '10|@VPsave #1'
-  - '10|@VPsave #2'
-  - 12,13|香港|@ripaojiedian
-  - 10|@OutlineReleasedKey
-  - 10|🚹73@oneclickvpnkeys
-  - 12,13|台湾5|@ripaojiedian
-  - 13|日本2|@ripaojiedian
-  - 13|日本3|@ripaojiedian
-  - '10|Telegram@vpnjey #11'
-  - '10|@OutlineReleasedKey #2'
-  - '10|@OutlineReleasedKey #1'
-  - 10|214601 | ️Telegram = t.me/v2ra...
-  - 14|NN_speednode_0023
-  - 10|@MigMigVPNSHOP
-  - 14|NL_speednode_0019
-  - 14|BR_speednode_0002
-  - '10|@OutlineReleasedKey #4'
-  - 10|@vasl_bashim
-  - 9|🇺🇸139909 | ⚡️Telegram = t.me/S...
-  - '10|Telegram@vpnjey #9'
-  - 13|日本4|@ripaojiedian
-  - '10|Telegram@vpnjey #1'
-  - '10|@OutlineReleasedKey #5'
-  - 14|FR_speednode_0007
-  - 12,13|马来西亚|@ripaojiedian
-  - 10|🚹66@oneclickvpnkeys
   - 10|🚹9@oneclickvpnkeys
+  - 9|🇺🇸139909 | ⚡️Telegram = t.me/S...
+  - 13|美国3|@ripaojiedian
   - 10|🚹100@v2ray_configs_pools
-  - 14|DK_speednode_0006
-  - 14|DE_speednode_0003
-  - 14|RO_speednode_0024
-  - '10|Telegram@vpnjey #13'
-  - '10|Telegram@vpnjey #7'
-  - 14|NL_speednode_0016
-  - 10|✅100@oneclickvpnkeys
-  - 12,13|韩国|@ripaojiedian
+  - '10|Telegram@vpnjey #16'
+  - 14|IE_speednode_0009
+  - '10|@appsooner ا ا '
+  - '10|@confiig_hub #1'
+  - '10|Telegram@vpnjey #15'
+  - 9|🇺🇸238789 | ⚡️Telegram = t.me/S...
+  - 14|NL_speednode_0020
+  - 10|+@Azarakhsh_Proxy+
+  - 12|🇺🇸 美国1|@ripaojiedian
   - '10|@ConfigV2RayNG '
+  - 10|@v2ray_phoenix
+  - 12|🇹🇼 台湾|@ripaojiedian
+  - 14|NL_speednode_0015
+  - 10|✅11@oneclickvpnkeys
+  - '10|Telegram@vpnjey #2'
+  - 14|NL_speednode_0014
+  - 12|🇭🇰 香港|@ripaojiedian
+  - 12|🇩🇪 德国|@ripaojiedian
+  - 10|✅4@oneclickvpnkeys
+  - 14|BR_speednode_0002
+  - '10|@OutlineReleasedKey #1'
+  - '10|@OutlineReleasedKey #6'
   - 12|🇹🇼 台湾2|@ripaojiedian
-  - 12,13|台湾4|@ripaojiedian
-  - 12,13|马来西亚2|@ripaojiedian
+  - 12|🇸🇬 新加坡|@ripaojiedian
+  - 10|@vasl_bashim
+  - 14|NL_speednode_0022
+  - '10|@OutlineReleasedKey #4'
   - 10|Telegram:@v2rayng3
   - 10|@VPsave
-  - 12|🇯🇵 日本2|@ripaojiedian
-  - 14|NL_speednode_0021
-  - 10|✅11@oneclickvpnkeys
-  - 10|96@oneclickvpnkeys
-  - '10|@appsooner ا ا '
-  - '10|@KAFING_2 #2'
-  - '10|@confiig_hub #1'
-  - 10|@KAFING_2
-  - 14|TW_speednode_0026
-  - 10|🚹11@oneclickvpnkeys
-  - 14|DK_speednode_0004
-  - 9|🇺🇸238789 | ⚡️Telegram = t.me/S...
-  - '10|@OutlineReleasedKey #6'
+  - 10|✅100@oneclickvpnkeys
+  - 10|✅97@oneclickvpnkeys
+  - '10|Telegram@vpnjey #7'
+  - '10|Telegram@vpnjey #3'
+  - 12|🇺🇸 美国3|@ripaojiedian
+  - 14|US_speednode_0027
+  - 14|DK_speednode_0005
+  - '10|Telegram@vpnjey #11'
+  - 14|RO_speednode_0024
   - 10|@ConfigV2RayNG
-  - 12|🇯🇵 日本3|@ripaojiedian
-  - 10|✅4@oneclickvpnkeys
-  - '10|Telegram@vpnjey #2'
-  - 10|🚹69@oneclickvpnkeys
-  - 10|@v2ray_phoenix
-  - 14|IE_speednode_0010
-  - 14|NL_speednode_0017
-  - 14|NL_speednode_0014
-  - 12,13|台湾8|@ripaojiedian
-  - '10|Telegram@vpnjey #16'
-  - 12|🇺🇸 美国1|@ripaojiedian
-  - 10|🚹15@oneclickvpnkeys
-  - '10|AhmadV2ray '
   - 12|🇹🇼 台湾3|@ripaojiedian
-  - 12|🇹🇼 台湾|@ripaojiedian
-  - 12,13|台湾9|@ripaojiedian
+  - 9,10|@V2rayNGVPN > کان رایگان
+  - 10|Telegram@vpnjey
+  - 10|@KAFING_2
+  - 10|🚹11@oneclickvpnkeys
+  - 12|🇺🇸 美国|@ripaojiedian
+  - 12|🇺🇸 美国2|@ripaojiedian
+  - '10|@OutlineReleasedKey #2'
+  - '10|Telegram@vpnjey #1'
+  - 10|🚹66@oneclickvpnkeys
+  - 12|🇯🇵 日本3|@ripaojiedian
+  - 14|FR_speednode_0007
+  - 14|IE_speednode_0010
+  - 10|@vpnbaz
+  - 10|🚹73@oneclickvpnkeys
+  - 14|DK_speednode_0004
+  - 13|日本4|@ripaojiedian
+  - '10|Telegram@vpnjey #13'
+  - '10|@VPsave #1'
+  - 12|🇭🇰 香港2|@ripaojiedian
+  - 10|@OutlineReleasedKey
+  - 13|日本2|@ripaojiedian
+  - 13|美国1|@ripaojiedian
+  - 10|🚹69@oneclickvpnkeys
+  - 14|TW_speednode_0026
+  - 14|NL_speednode_0021
+  - 14|NL_speednode_0019
+  - 14|NL_speednode_0018
+  - '10|@vasl_bashim #1'
+  - 10|🚹62@oneclickvpnkeys
+  - '10|@OutlineReleasedKey #5'
+  - 10|🚹15@oneclickvpnkeys
+  - '10|Telegram@vpnjey #5'
   - '10|@OutlineReleasedKey #3'
-  - 14|NL_speednode_0022
+  - 12|🇬🇧 英国|@ripaojiedian
+  - 10|96@oneclickvpnkeys
+  - 14|NL_speednode_0017
+  - 14|DK_speednode_0006
+  - 10|214601 | ️Telegram = t.me/v2ra...
+  - 12|🇯🇵 日本2|@ripaojiedian
+  - 10|@MigMigVPNSHOP
+  - 13|日本3|@ripaojiedian
+  - '10|AhmadV2ray '
+  - 10|🚹37@oneclickvpnkeys
+  - '10|@VPsave #2'
+  - 12|🇯🇵 日本4|@ripaojiedian
+  - '10|@KAFING_2 #2'
+  - 10|✅8@oneclickvpnkeys
+  - 10|🚹97@v2ray_configs_pools
+  - 14|DE_speednode_0003
+  - 12|🇬🇧 英国2|@ripaojiedian
+  - 14|GB_speednode_0008
+  - 14|NL_speednode_0016
+  - 14|NN_speednode_0023
+  - '10|Telegram@vpnjey #9'
   type: fallback
   url: https://www.google.com/
 - interval: 300
@@ -1245,7 +1130,8 @@ proxy-groups:
   - 9|🇺🇸139909 | ⚡️Telegram = t.me/S...
   - 12|🇺🇸 美国1|@ripaojiedian
   - 12|🇺🇸 美国3|@ripaojiedian
-  - 12,13|美国2|@ripaojiedian
+  - 12|🇺🇸 美国2|@ripaojiedian
+  - 12|🇺🇸 美国|@ripaojiedian
   - 13|美国1|@ripaojiedian
   - 13|美国3|@ripaojiedian
   - 14|US_speednode_0027
@@ -1255,13 +1141,6 @@ proxy-groups:
   - 12|🇹🇼 台湾2|@ripaojiedian
   - 12|🇹🇼 台湾3|@ripaojiedian
   - 12|🇹🇼 台湾|@ripaojiedian
-  - 12,13|台湾1|@ripaojiedian
-  - 12,13|台湾5|@ripaojiedian
-  - 12,13|台湾4|@ripaojiedian
-  - 12,13|台湾6|@ripaojiedian
-  - 12,13|台湾7|@ripaojiedian
-  - 12,13|台湾8|@ripaojiedian
-  - 12,13|台湾9|@ripaojiedian
   - 14|TW_speednode_0026
   type: select
 - name: 🇨🇳 中国
@@ -1271,7 +1150,7 @@ proxy-groups:
 - name: 🇭🇰 香港
   proxies:
   - 12|🇭🇰 香港2|@ripaojiedian
-  - 12,13|香港|@ripaojiedian
+  - 12|🇭🇰 香港|@ripaojiedian
   type: select
 - name: 🇨🇦 加拿大
   proxies:
@@ -1283,16 +1162,17 @@ proxy-groups:
   type: select
 - name: 🇸🇬 新加坡
   proxies:
-  - REJECT
+  - 12|🇸🇬 新加坡|@ripaojiedian
   type: select
 - name: 🇬🇧 英国
   proxies:
+  - 12|🇬🇧 英国|@ripaojiedian
+  - 12|🇬🇧 英国2|@ripaojiedian
   - 14|GB_speednode_0008
   type: select
 - name: 🇰🇷 韩国
   proxies:
-  - 12,13|韩国|@ripaojiedian
-  - 12,13|韩国2|@ripaojiedian
+  - REJECT
   type: select
 - name: 🇷🇺 俄罗斯
   proxies:
@@ -1300,6 +1180,7 @@ proxy-groups:
   type: select
 - name: 🇩🇪 德国
   proxies:
+  - 12|🇩🇪 德国|@ripaojiedian
   - 14|DE_speednode_0003
   type: select
 rules:
