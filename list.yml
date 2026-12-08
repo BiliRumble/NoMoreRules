@@ -1,4 +1,4 @@
-# Update: 2026-12-08 01:48
+# Update: 2026-12-08 13:52
 allow-lan: false
 dns:
   enable: true
@@ -17,7 +17,16 @@ ipv6: true
 log-level: warning
 mixed-port: 7890
 mode: rule
-proxies: []
+proxies:
+- name: 12,13|台湾1|@ripaojiedian
+  network: tcp
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: zhilegelian444.bpca2026.top
+  skip-cert-verify: true
+  sni: zhilegelian444.bpca2026.top
+  type: trojan
+  udp: true
 proxy-groups:
 - name: 🚀 选择代理
   proxies:
@@ -28,7 +37,8 @@ proxy-groups:
   type: select
 - interval: 300
   name: ♻ 自动选择
-  proxies: &id001 []
+  proxies: &id001
+  - 12,13|台湾1|@ripaojiedian
   type: fallback
   url: https://www.google.com/
 - interval: 300

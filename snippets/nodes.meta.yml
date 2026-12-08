@@ -577,38 +577,78 @@ proxies:
   sni: gb011.fjolskylduoryggisverndar.com
   type: anytls
   udp: true
-- name: 12|🇸🇬 新加坡|@ripaojiedian
-  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-  port: 443
-  server: sg001.fjolskylduoryggisverndar.com
-  skip-cert-verify: true
-  sni: sg001.fjolskylduoryggisverndar.com
-  type: anytls
-  udp: true
-- name: 12|🇺🇸 美国2|@ripaojiedian
-  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-  port: 443
-  server: us014.fjolskylduoryggisverndar.com
-  skip-cert-verify: true
-  sni: us014.fjolskylduoryggisverndar.com
-  type: anytls
-  udp: true
-- name: 12|🇺🇸 美国|@ripaojiedian
-  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-  port: 443
-  server: us010.fjolskylduoryggisverndar.com
-  skip-cert-verify: true
-  sni: us010.fjolskylduoryggisverndar.com
-  type: anytls
-  udp: true
 - name: 12|🇭🇰 香港|@ripaojiedian
-  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-  port: 443
-  server: hk002.fjolskylduoryggisverndar.com
+  network: ws
+  port: 1891
+  server: 216.236.51.62
+  servername: senflarelink-node-ze0qm5.pages.dev
   skip-cert-verify: true
-  sni: hk002.fjolskylduoryggisverndar.com
-  type: anytls
+  tfo: false
+  tls: true
+  type: vless
   udp: true
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  ws-opts:
+    headers:
+      Host: senflarelink-node-ze0qm5.pages.dev
+    path: /
+    v2ray-http-upgrade: false
+- name: 12|🇰🇷 韩国|@ripaojiedian
+  network: ws
+  port: 18245
+  server: 211.219.251.27
+  servername: senflarelink-node-l0zzug.pages.dev
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  ws-opts:
+    headers:
+      Host: senflarelink-node-l0zzug.pages.dev
+    path: /
+    v2ray-http-upgrade: false
+- name: 12|🇯🇵 日本|@ripaojiedian
+  network: ws
+  port: 443
+  server: 52.197.247.0
+  servername: senflarelink-node-4ov84o.pages.dev
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  ws-opts:
+    headers:
+      Host: senflarelink-node-4ov84o.pages.dev
+    path: /
+    v2ray-http-upgrade: false
+- name: 12,13|台湾1|@ripaojiedian
+  network: tcp
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: zhilegelian444.bpca2026.top
+  skip-cert-verify: true
+  sni: zhilegelian444.bpca2026.top
+  type: trojan
+  udp: true
+- flow: xtls-rprx-vision
+  name: 12,13|新加坡|@ripaojiedian
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 8-mXzYkKz20Ky5o_BWYYvFDBiFn6jPgG37dJ9A8c51g
+    short-id: d775f62d2182fd20
+  server: 107.149.188.123
+  servername: www.17173.com
+  skip-cert-verify: true
+  tfo: false
+  tls: false
+  type: vless
+  udp: true
+  uuid: 4778eb4d-21e3-4c19-96e5-75c838ca5921
 - flow: ''
   name: 13|日本3|@ripaojiedian
   network: ws
@@ -689,6 +729,45 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: '%2Fws'
+- flow: ''
+  name: 13|香港|@ripaojiedian
+  network: ws
+  port: 1891
+  server: 216.236.51.62
+  servername: senflarelink-node-ze0qm5.pages.dev
+  tls: true
+  type: vless
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  ws-opts:
+    headers:
+      Host: senflarelink-node-ze0qm5.pages.dev
+    path: '%2F'
+- flow: ''
+  name: 13|韩国|@ripaojiedian
+  network: ws
+  port: 18245
+  server: 211.219.251.27
+  servername: senflarelink-node-l0zzug.pages.dev
+  tls: true
+  type: vless
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  ws-opts:
+    headers:
+      Host: senflarelink-node-l0zzug.pages.dev
+    path: '%2F'
+- flow: ''
+  name: 13|日本|@ripaojiedian
+  network: ws
+  port: 443
+  server: 52.197.247.0
+  servername: senflarelink-node-4ov84o.pages.dev
+  tls: true
+  type: vless
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  ws-opts:
+    headers:
+      Host: senflarelink-node-4ov84o.pages.dev
+    path: '%2F'
 - name: 14|BE_speednode_0001
   port: 443
   server: 146.70.123.98

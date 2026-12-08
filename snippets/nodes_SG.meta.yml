@@ -13,11 +13,19 @@ proxies:
   sni: vpn-sg-001.fastervpn.world
   tls: false
   type: hysteria2
-- name: 12|🇸🇬 新加坡|@ripaojiedian
-  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 12,13|新加坡|@ripaojiedian
+  network: tcp
   port: 443
-  server: sg001.fjolskylduoryggisverndar.com
+  reality-opts:
+    public-key: 8-mXzYkKz20Ky5o_BWYYvFDBiFn6jPgG37dJ9A8c51g
+    short-id: d775f62d2182fd20
+  server: 107.149.188.123
+  servername: www.17173.com
   skip-cert-verify: true
-  sni: sg001.fjolskylduoryggisverndar.com
-  type: anytls
+  tfo: false
+  tls: false
+  type: vless
   udp: true
+  uuid: 4778eb4d-21e3-4c19-96e5-75c838ca5921
