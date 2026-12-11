@@ -1,4 +1,4 @@
-# Update: 2026-12-10 15:12
+# Update: 2026-12-11 10:08
 allow-lan: false
 dns:
   enable: true
@@ -27,13 +27,6 @@ proxies:
   sni: zhilegelian444.bpca2026.top
   type: trojan
   udp: true
-- cipher: aes-256-gcm
-  name: 12|🇯🇵 日本2|@ripaojiedian
-  password: '123456'
-  port: 5555
-  server: 8.216.8.135
-  type: ss
-  udp: true
 proxy-groups:
 - name: 🚀 选择代理
   proxies:
@@ -46,7 +39,6 @@ proxy-groups:
   name: ♻ 自动选择
   proxies: &id001
   - 12,13|台湾1|@ripaojiedian
-  - 12|🇯🇵 日本2|@ripaojiedian
   type: fallback
   url: https://www.google.com/
 - interval: 300
