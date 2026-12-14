@@ -1,4 +1,4 @@
-# Update: 2026-12-14 04:33
+# Update: 2026-12-14 17:13
 allow-lan: false
 dns:
   enable: true
@@ -27,6 +27,24 @@ proxies:
   sni: zhilegelian444.bpca2026.top
   type: trojan
   udp: true
+- name: 12,13|新加坡|@ripaojiedian
+  network: tcp
+  password: fad9c91a-2f3e-4c44-aa99-d46d695575f0
+  port: 27200
+  server: f01.fzvip1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+  udp: true
+- name: 12,13|日本|@ripaojiedian
+  network: tcp
+  password: fad9c91a-2f3e-4c44-aa99-d46d695575f0
+  port: 27160
+  server: f01.fzvip1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+  udp: true
 proxy-groups:
 - name: 🚀 选择代理
   proxies:
@@ -38,6 +56,8 @@ proxy-groups:
 - interval: 300
   name: ♻ 自动选择
   proxies: &id001
+  - 12,13|日本|@ripaojiedian
+  - 12,13|新加坡|@ripaojiedian
   - 12,13|台湾1|@ripaojiedian
   type: fallback
   url: https://www.google.com/
