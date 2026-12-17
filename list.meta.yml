@@ -1,4 +1,4 @@
-# Update: 2026-12-17 07:37
+# Update: 2026-12-17 11:49
 allow-lan: false
 dns:
   enable: true
@@ -574,40 +574,39 @@ proxies:
       Host: itunes.apple.com
     path: /ws
     v2ray-http-upgrade: false
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: 11,12|印度|@ripaojiedian
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 155.117.141.7
-  servername: cloudflare.com
-  skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - alterId: 0
   cipher: auto
   name: 11|🇹🇼 台湾4|@ripaojiedian
-  port: 11371
-  server: 136.176.200.6
+  port: 1270
+  server: 136.176.200.8
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: 11|🇭🇰 香港3|@ripaojiedian
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.247.44.9
-  type: ss
+- alterId: 0
+  cipher: auto
+  name: 11|🇯🇵 日本6|@ripaojiedian
+  port: 1270
+  server: 163.8.44.8
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
   udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 11|🇭🇰 香港3|@ripaojiedian
+  port: 1270
+  server: 87.83.171.8
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - client-fingerprint: random
   flow: xtls-rprx-vision
   name: 11,12|香港2|@ripaojiedian
@@ -616,7 +615,7 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 151.247.44.7
+  server: 151.247.44.16
   servername: cloudflare.com
   skip-cert-verify: true
   tfo: false
@@ -788,8 +787,28 @@ proxies:
   cipher: auto
   name: 12|台湾4|@ripaojiedian
   network: tcp
-  port: '11371'
-  server: 136.176.200.6
+  port: '1270'
+  server: 136.176.200.8
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 12|日本6|@ripaojiedian
+  network: tcp
+  port: '1270'
+  server: 163.8.44.8
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 12|香港3|@ripaojiedian
+  network: tcp
+  port: '1270'
+  server: 87.83.171.8
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -987,94 +1006,96 @@ proxy-groups:
 - interval: 300
   name: ♻ 自动选择
   proxies: &id001
-  - 13|IE_speednode_0010
-  - 9|Telegram:@v2rayng3
-  - '9|Telegram@vpnjey #2'
-  - 9|@EXPRESSVPN_420
-  - 13|NL_speednode_0014
-  - 12|美国1|@ripaojiedian
-  - 13|DK_speednode_0005
-  - '9|@OutlineReleasedKey #3'
   - 9|@vmesskhodam
-  - 11|🇹🇼 台湾3|@ripaojiedian
-  - 8|🇸🇬 16@exclavevpn
   - 13|DK_speednode_0004
+  - 13|FR_speednode_0007
+  - 9|Telegram:@v2rayng3
+  - '9|@OutlineReleasedKey #7'
+  - 8,9|📤41@oneclickvpnkeys
   - 9|🚹100@v2ray_configs_pools
-  - '9|Telegram@vpnjey #10'
-  - 11|🇯🇵 日本4|@ripaojiedian
-  - '9|Telegram@vpnjey #14'
-  - 13|BE_speednode_0001
   - 9|Telegram@vpnjey
-  - '9|Telegram@vpnjey #18'
-  - 13|NL_speednode_0022
-  - 11,12|印度|@ripaojiedian
-  - '9|@OutlineReleasedKey #8'
-  - '9|Telegram@vpnjey #6'
+  - 12|美国3|@ripaojiedian
+  - '9|@confiig_hub #1'
+  - 13|DK_speednode_0005
+  - '9|Telegram@vpnjey #8'
+  - 11|🇹🇼 台湾4|@ripaojiedian
   - 11,12|香港2|@ripaojiedian
-  - 11,12|台湾1|@ripaojiedian
-  - 9| @prrofile_purple (تلگرام)
-  - 11|🇭🇰 香港|@ripaojiedian
-  - '9|@appsooner ا ا '
-  - 9|@OutlineReleasedKey
-  - 11|🇺🇸 美国|@ripaojiedian
+  - 13|US_speednode_0027
+  - 13|NL_speednode_0020
+  - 11|🇹🇼 台湾2|@ripaojiedian
+  - '9|Telegram@vpnjey #2'
+  - 13|NL_speednode_0014
+  - 13|IE_speednode_0010
+  - 12|美国2|@ripaojiedian
+  - 11|🇹🇼 台湾|@ripaojiedian
   - 12|日本3|@ripaojiedian
   - 11|🇯🇵 日本2|@ripaojiedian
-  - 11|🇹🇼 台湾|@ripaojiedian
-  - 12|日本1|@ripaojiedian
-  - '9|Telegram@vpnjey #4'
-  - 13|FR_speednode_0007
-  - 9|@B2Hub
-  - 13|NL_speednode_0017
-  - 13|NL_speednode_0016
-  - 9|+@Azarakhsh_Proxy+
-  - 11|🇭🇰 香港3|@ripaojiedian
-  - 9|97@v2ray_configs_pools
-  - '9|Telegram@vpnjey #16'
-  - 13|TW_speednode_0026
-  - 13|NL_speednode_0018
-  - 13|NL_speednode_0015
-  - 13|NL_speednode_0019
-  - 11|🇺🇸 美国2|@ripaojiedian
-  - 12|美国|@ripaojiedian
-  - '9|@OutlineReleasedKey #6'
-  - 12|日本4|@ripaojiedian
-  - 12|日本|@ripaojiedian
-  - 13|GB_speednode_0008
-  - 11|🇹🇼 台湾4|@ripaojiedian
-  - '9|Telegram@vpnjey #12'
-  - 9|63@oneclickvpnkeys
-  - 9|@KAFING_2
-  - 13|IE_speednode_0009
-  - 11|🇹🇼 台湾2|@ripaojiedian
-  - 8,9|📤41@oneclickvpnkeys
   - 11|🇺🇸 美国1|@ripaojiedian
-  - '9|@OutlineReleasedKey #2'
-  - '9|@OutlineReleasedKey #4'
-  - 13|RO_speednode_0024
   - 12|日本2|@ripaojiedian
-  - 11|🇯🇵 日本3|@ripaojiedian
-  - 13|US_speednode_0027
-  - 11|🇯🇵 日本|@ripaojiedian
+  - 11|🇺🇸 美国3|@ripaojiedian
+  - 11|🇯🇵 日本6|@ripaojiedian
   - 13|DE_speednode_0003
-  - 12|美国3|@ripaojiedian
-  - 12|日本5|@ripaojiedian
+  - 12|日本4|@ripaojiedian
+  - 13|NL_speednode_0021
+  - 13|NN_speednode_0023
+  - '9|@OutlineReleasedKey #4'
+  - 9|@B2Hub
+  - '9|@OutlineReleasedKey #3'
+  - '9|Telegram@vpnjey #12'
+  - 13|TW_speednode_0026
+  - 11,12|台湾1|@ripaojiedian
+  - 13|GB_speednode_0008
+  - 13|NL_speednode_0018
+  - 9|97@v2ray_configs_pools
+  - '9|Telegram@vpnjey #10'
+  - 9|@EXPRESSVPN_420
+  - 12|日本6|@ripaojiedian
+  - 9|63@oneclickvpnkeys
+  - 11|🇹🇼 台湾3|@ripaojiedian
+  - 11|🇯🇵 日本|@ripaojiedian
+  - '9|Telegram@vpnjey #14'
+  - 13|BE_speednode_0001
+  - 11|🇺🇸 美国|@ripaojiedian
   - 13|DK_speednode_0006
+  - 13|IE_speednode_0009
+  - 13|NL_speednode_0017
+  - '9|Telegram@vpnjey #4'
+  - '9|Telegram@vpnjey #6'
   - '9|@KAFING_2 #2'
   - '9|@OutlineReleasedKey #1'
-  - '9|@OutlineReleasedKey #5'
-  - 13|BR_speednode_0002
-  - 13|NL_speednode_0020
-  - '9|Telegram@vpnjey #8'
-  - '9|@prrofile_purple | ViP '
-  - 11|🇺🇸 美国3|@ripaojiedian
-  - 13|NL_speednode_0021
-  - 11|🇯🇵 日本5|@ripaojiedian
-  - 11|🇯🇵 日本1|@ripaojiedian
-  - '9|@OutlineReleasedKey #7'
+  - 11|🇭🇰 香港|@ripaojiedian
+  - 9| @prrofile_purple (تلگرام)
+  - '9|Telegram@vpnjey #18'
+  - 11|🇯🇵 日本4|@ripaojiedian
+  - 13|RO_speednode_0024
+  - '9|Telegram@vpnjey #16'
+  - 12|日本5|@ripaojiedian
+  - '9|@appsooner ا ا '
+  - '9|@OutlineReleasedKey #8'
+  - 8|🇸🇬 16@exclavevpn
+  - 13|NL_speednode_0019
+  - '9|@OutlineReleasedKey #6'
+  - 9|@OutlineReleasedKey
+  - 12|日本1|@ripaojiedian
   - 12|台湾4|@ripaojiedian
-  - 13|NN_speednode_0023
-  - '9|@confiig_hub #1'
-  - 12|美国2|@ripaojiedian
+  - 9|+@Azarakhsh_Proxy+
+  - 11|🇯🇵 日本1|@ripaojiedian
+  - 13|NL_speednode_0022
+  - 12|香港3|@ripaojiedian
+  - 12|美国1|@ripaojiedian
+  - 11|🇯🇵 日本3|@ripaojiedian
+  - 9|@KAFING_2
+  - 11|🇺🇸 美国2|@ripaojiedian
+  - 11|🇯🇵 日本5|@ripaojiedian
+  - 13|NL_speednode_0016
+  - '9|@OutlineReleasedKey #5'
+  - 13|NL_speednode_0015
+  - '9|@OutlineReleasedKey #2'
+  - 13|BR_speednode_0002
+  - 12|日本|@ripaojiedian
+  - '9|@prrofile_purple | ViP '
+  - 12|美国|@ripaojiedian
+  - 11|🇭🇰 香港3|@ripaojiedian
   type: fallback
   url: https://www.google.com/
 - interval: 300
@@ -1136,12 +1157,14 @@ proxy-groups:
   - 11|🇯🇵 日本2|@ripaojiedian
   - 11|🇯🇵 日本5|@ripaojiedian
   - 11|🇯🇵 日本|@ripaojiedian
+  - 11|🇯🇵 日本6|@ripaojiedian
   - 12|日本3|@ripaojiedian
   - 12|日本4|@ripaojiedian
   - 12|日本1|@ripaojiedian
   - 12|日本2|@ripaojiedian
   - 12|日本5|@ripaojiedian
   - 12|日本|@ripaojiedian
+  - 12|日本6|@ripaojiedian
   type: select
 - name: 🇺🇸 美国
   proxies:
@@ -1174,6 +1197,7 @@ proxy-groups:
   - 11|🇭🇰 香港|@ripaojiedian
   - 11|🇭🇰 香港3|@ripaojiedian
   - 11,12|香港2|@ripaojiedian
+  - 12|香港3|@ripaojiedian
   type: select
 - name: 🇨🇦 加拿大
   proxies:
