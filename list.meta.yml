@@ -1,4 +1,4 @@
-# Update: 2026-12-17 20:01
+# Update: 2026-12-18 03:27
 allow-lan: false
 dns:
   enable: true
@@ -28,7 +28,7 @@ proxies:
   sni: www.cloudflare.com
   tls: false
   type: hysteria2
-- name: 9,10|📤41@oneclickvpnkeys
+- name: 9|15@exclavevpn
   obfs: salamander
   obfs-password: qtcRpbf5MPDoZwa2cjpDv5c3
   password: t2lvBYjIC4MotWkAiOwURbQKd25rtE3O
@@ -36,6 +36,13 @@ proxies:
   server: hhhhh.apruxdomain.lol
   skip-cert-verify: true
   sni: hhhhh.apruxdomain.lol
+  tls: false
+  type: hysteria2
+- name: 10|245706 | Telegram = t.me/SOSke...
+  password: 0b396097d052915ef304b40d2bda6a2d
+  port: 8443
+  server: 179.254.94.184
+  skip-cert-verify: true
   tls: false
   type: hysteria2
 - name: 10|@B2Hub
@@ -54,13 +61,6 @@ proxies:
   server: 108.181.9.242
   skip-cert-verify: true
   sni: iosapps.itunes.apple.com
-  tls: false
-  type: hysteria2
-- name: 10|63@oneclickvpnkeys
-  password: 3eb28e94-7137-4597-9cc1-e54481ca1f52
-  port: 443
-  server: 45.133.210.40
-  sni: hys25.aidating.am
   tls: false
   type: hysteria2
 - name: 10|Telegram:@v2rayng3
@@ -83,7 +83,7 @@ proxies:
   sni: dash.mahdighofran.xyz
   tls: false
   type: hysteria2
-- name: '10|@appsooner ا ا '
+- name: 10|@appsooner ا ا ️
   obfs: salamander
   obfs-password: qrl-03E8Q6JaUlAkOPHXQBwN
   password: 74bec046f0004aa5bc280ecc4ab50465
@@ -149,7 +149,7 @@ proxies:
   sni: us.accuratenetworkchecker.ir
   tls: false
   type: hysteria2
-- name: '10|@prrofile_purple | ViP '
+- name: 10|@prrofile_purple | ViP ⚡
   obfs: salamander
   obfs-password: Telegram@vpnjey
   password: Telegram
@@ -195,6 +195,15 @@ proxies:
   server: sync.lvregina.top
   skip-cert-verify: true
   sni: sync.lvregina.top
+  tls: false
+  type: hysteria2
+- name: '10|@VPsave #1'
+  obfs: salamander
+  obfs-password: da46afcd70aee39439c6bfdafa387235
+  password: aa1277571258a76e3274aa6bb30e38aa
+  port: 443
+  server: 48.102.166.185
+  skip-cert-verify: false
   tls: false
   type: hysteria2
 - name: 10|@KAFING_2
@@ -255,7 +264,7 @@ proxies:
   sni: app.streamru30.net
   tls: false
   type: hysteria2
-- name: '10|@OutlineReleasedKey #8'
+- name: 10|245694 | ⚡️Telegram = t.me/SOS...
   password: ff7af332-575f-4078-b4cc-0c6945a90fa6
   port: 443
   server: 66.90.116.144
@@ -271,6 +280,13 @@ proxies:
   server: 130.49.161.70
   skip-cert-verify: false
   sni: hy2.aspidnet.xyz
+  tls: false
+  type: hysteria2
+- name: 10|🇺🇸245693 | ⚡️Telegram = t.me/S...
+  password: suAmQS9LlInNq4Wumh-FUF4GGlpgmG_g
+  port: 8443
+  server: 159.223.157.129
+  skip-cert-verify: true
   tls: false
   type: hysteria2
 - name: '10|Telegram@vpnjey #6'
@@ -341,6 +357,14 @@ proxies:
   server: 179.61.138.145
   skip-cert-verify: true
   sni: de2.jey.cc.cd
+  tls: false
+  type: hysteria2
+- name: 10|245692 | ⚡️Telegram = t.me/SOS...
+  password: zhangyang
+  port: 6443
+  server: 130.61.50.75
+  skip-cert-verify: true
+  sni: 130.61.50.75
   tls: false
   type: hysteria2
 - name: 12|🇯🇵 日本3|@ripaojiedian
@@ -1006,96 +1030,99 @@ proxy-groups:
 - interval: 300
   name: ♻ 自动选择
   proxies: &id001
-  - 10|@OutlineReleasedKey
-  - 9,10|📤41@oneclickvpnkeys
-  - 14|BE_speednode_0001
-  - 10|🚹100@v2ray_configs_pools
-  - '10|@KAFING_2 #2'
-  - '10|@OutlineReleasedKey #4'
-  - 14|RO_speednode_0024
-  - 10|@KAFING_2
-  - 13|日本1|@ripaojiedian
-  - 13|台湾4|@ripaojiedian
-  - 12|🇯🇵 日本5|@ripaojiedian
-  - 14|IE_speednode_0010
-  - 10|63@oneclickvpnkeys
-  - '10|@OutlineReleasedKey #8'
-  - 14|NL_speednode_0017
-  - '10|Telegram@vpnjey #8'
-  - 13|日本3|@ripaojiedian
-  - 12|🇯🇵 日本3|@ripaojiedian
-  - 14|US_speednode_0027
-  - '10|Telegram@vpnjey #4'
-  - 10| @prrofile_purple (تلگرام)
-  - 12,13|台湾1|@ripaojiedian
-  - 10|@vmesskhodam
-  - 12|🇺🇸 美国|@ripaojiedian
-  - '10|@appsooner ا ا '
-  - 14|GB_speednode_0008
-  - 13|香港3|@ripaojiedian
-  - 12|🇹🇼 台湾4|@ripaojiedian
-  - '10|Telegram@vpnjey #18'
-  - 13|美国3|@ripaojiedian
-  - 14|NL_speednode_0022
-  - 12|🇺🇸 美国1|@ripaojiedian
-  - '10|Telegram@vpnjey #16'
-  - 13|日本|@ripaojiedian
-  - 10|@B2Hub
-  - 14|NN_speednode_0023
-  - 14|NL_speednode_0014
-  - 10|97@v2ray_configs_pools
-  - '10|@OutlineReleasedKey #5'
-  - '10|@confiig_hub #1'
-  - '10|@OutlineReleasedKey #1'
-  - 12|🇯🇵 日本1|@ripaojiedian
-  - 12|🇭🇰 香港3|@ripaojiedian
-  - 13|美国1|@ripaojiedian
-  - 12|🇹🇼 台湾2|@ripaojiedian
-  - 12,13|香港2|@ripaojiedian
-  - 13|日本5|@ripaojiedian
-  - 12|🇺🇸 美国2|@ripaojiedian
-  - 14|IE_speednode_0009
-  - '10|Telegram@vpnjey #14'
-  - 12|🇯🇵 日本|@ripaojiedian
-  - 13|美国2|@ripaojiedian
-  - '10|Telegram@vpnjey #2'
-  - 14|DK_speednode_0006
-  - 10|Telegram:@v2rayng3
-  - 14|NL_speednode_0021
-  - '10|@OutlineReleasedKey #3'
-  - 13|日本6|@ripaojiedian
-  - 12|🇭🇰 香港|@ripaojiedian
-  - 14|NL_speednode_0015
-  - 12|🇹🇼 台湾|@ripaojiedian
-  - 14|TW_speednode_0026
-  - 13|日本2|@ripaojiedian
-  - '10|Telegram@vpnjey #12'
-  - '10|@OutlineReleasedKey #7'
-  - 12|🇯🇵 日本6|@ripaojiedian
-  - 14|FR_speednode_0007
-  - 12|🇺🇸 美国3|@ripaojiedian
-  - 14|NL_speednode_0018
-  - 10|Telegram@vpnjey
-  - 14|NL_speednode_0020
   - 12|🇯🇵 日本2|@ripaojiedian
   - 14|NL_speednode_0016
-  - '10|@OutlineReleasedKey #6'
-  - 12|🇹🇼 台湾3|@ripaojiedian
-  - 14|DK_speednode_0005
-  - '10|Telegram@vpnjey #6'
-  - 14|BR_speednode_0002
-  - 13|美国|@ripaojiedian
-  - '10|Telegram@vpnjey #10'
+  - 12|🇺🇸 美国2|@ripaojiedian
+  - 12|🇹🇼 台湾4|@ripaojiedian
+  - 12|🇯🇵 日本5|@ripaojiedian
+  - 9|15@exclavevpn
+  - 10|245692 | ⚡️Telegram = t.me/SOS...
+  - 13|日本6|@ripaojiedian
+  - 10|97@v2ray_configs_pools
+  - 12|🇯🇵 日本1|@ripaojiedian
+  - 12|🇹🇼 台湾|@ripaojiedian
+  - 14|NN_speednode_0023
+  - 12|🇺🇸 美国3|@ripaojiedian
+  - 12|🇯🇵 日本3|@ripaojiedian
+  - 13|日本3|@ripaojiedian
+  - 10|@KAFING_2
+  - 14|GB_speednode_0008
+  - 13|日本1|@ripaojiedian
+  - 12|🇺🇸 美国1|@ripaojiedian
+  - 13|日本2|@ripaojiedian
+  - 14|US_speednode_0027
+  - 12|🇹🇼 台湾2|@ripaojiedian
+  - 14|IE_speednode_0009
   - 10|@EXPRESSVPN_420
-  - '10|@OutlineReleasedKey #2'
-  - 14|NL_speednode_0019
   - 12|🇯🇵 日本4|@ripaojiedian
-  - 10|+@Azarakhsh_Proxy+
-  - 9|🇸🇬 16@exclavevpn
+  - 14|NL_speednode_0020
+  - 12|🇹🇼 台湾3|@ripaojiedian
+  - 12|🇯🇵 日本|@ripaojiedian
   - 14|DK_speednode_0004
-  - 13|日本4|@ripaojiedian
+  - 14|NL_speednode_0019
+  - 13|美国1|@ripaojiedian
+  - 13|日本5|@ripaojiedian
+  - 14|NL_speednode_0015
+  - 13|美国|@ripaojiedian
+  - 14|NL_speednode_0014
+  - '10|Telegram@vpnjey #12'
+  - 10|245694 | ⚡️Telegram = t.me/SOS...
+  - 10|@OutlineReleasedKey
+  - 10|🚹100@v2ray_configs_pools
+  - 14|NL_speednode_0022
+  - 14|NL_speednode_0017
+  - '10|Telegram@vpnjey #18'
+  - 12|🇯🇵 日本6|@ripaojiedian
+  - 12,13|香港2|@ripaojiedian
+  - 10|Telegram@vpnjey
+  - '10|@confiig_hub #1'
+  - 12|🇭🇰 香港3|@ripaojiedian
+  - 10|Telegram:@v2rayng3
+  - '10|Telegram@vpnjey #8'
+  - 14|NL_speednode_0018
+  - 10|🇺🇸245693 | ⚡️Telegram = t.me/S...
+  - 10|@prrofile_purple | ViP ⚡
+  - 13|美国2|@ripaojiedian
+  - 12|🇺🇸 美国|@ripaojiedian
+  - '10|@OutlineReleasedKey #7'
+  - 14|FR_speednode_0007
+  - 14|BR_speednode_0002
+  - '10|@OutlineReleasedKey #1'
+  - 14|TW_speednode_0026
+  - 14|RO_speednode_0024
+  - 10|+@Azarakhsh_Proxy+
+  - '10|@OutlineReleasedKey #3'
+  - '10|@OutlineReleasedKey #5'
+  - '10|@OutlineReleasedKey #2'
   - 14|DE_speednode_0003
-  - '10|@prrofile_purple | ViP '
+  - '10|@OutlineReleasedKey #6'
+  - '10|@OutlineReleasedKey #4'
+  - '10|Telegram@vpnjey #4'
+  - 10|@vmesskhodam
+  - 13|日本4|@ripaojiedian
+  - '10|Telegram@vpnjey #6'
+  - 13|台湾4|@ripaojiedian
+  - 13|美国3|@ripaojiedian
+  - 12,13|台湾1|@ripaojiedian
+  - 13|香港3|@ripaojiedian
+  - 10|@B2Hub
+  - 10| @prrofile_purple (تلگرام)
+  - 10|@appsooner ا ا ️
+  - 12|🇭🇰 香港|@ripaojiedian
+  - '10|Telegram@vpnjey #14'
+  - '10|Telegram@vpnjey #10'
+  - 14|DK_speednode_0006
+  - 14|BE_speednode_0001
+  - '10|@VPsave #1'
+  - 10|245706 | Telegram = t.me/SOSke...
+  - '10|@KAFING_2 #2'
+  - 9|🇸🇬 16@exclavevpn
+  - 14|NL_speednode_0021
+  - '10|Telegram@vpnjey #2'
+  - '10|Telegram@vpnjey #16'
+  - 14|DK_speednode_0005
+  - 13|日本|@ripaojiedian
+  - 14|IE_speednode_0010
   type: fallback
   url: https://www.google.com/
 - interval: 300
@@ -1168,6 +1195,7 @@ proxy-groups:
   type: select
 - name: 🇺🇸 美国
   proxies:
+  - 10|🇺🇸245693 | ⚡️Telegram = t.me/S...
   - 12|🇺🇸 美国1|@ripaojiedian
   - 12|🇺🇸 美国3|@ripaojiedian
   - 12|🇺🇸 美国|@ripaojiedian
