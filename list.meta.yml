@@ -1,4 +1,4 @@
-# Update: 2026-12-18 12:13
+# Update: 2026-12-18 19:44
 allow-lan: false
 dns:
   enable: true
@@ -45,7 +45,14 @@ proxies:
   sni: 171.22.183.158
   tls: false
   type: hysteria2
-- name: 10|245706 | Telegram = t.me/SOSke...
+- name: 10|@OutlineReleasedKey
+  password: 04920673-035c-410d-94e4-5b1469d3fb6f
+  port: 42848
+  server: 91.211.27.231
+  sni: 91.211.27.231
+  tls: false
+  type: hysteria2
+- name: 10|@canfingV2rayNG
   password: 0b396097d052915ef304b40d2bda6a2d
   port: 8443
   server: 179.254.94.184
@@ -90,7 +97,7 @@ proxies:
   sni: dash.mahdighofran.xyz
   tls: false
   type: hysteria2
-- name: 10|@appsooner ا ا ️
+- name: '10|@appsooner ا ا '
   obfs: salamander
   obfs-password: qrl-03E8Q6JaUlAkOPHXQBwN
   password: 74bec046f0004aa5bc280ecc4ab50465
@@ -108,7 +115,7 @@ proxies:
   sni: www.lovelive-anime.jp
   tls: false
   type: hysteria2
-- name: 10|@OutlineReleasedKey
+- name: '10|@OutlineReleasedKey #1'
   password: FuxeHy2_2026Pass
   port: 443
   server: 38.207.136.9
@@ -148,7 +155,7 @@ proxies:
   sni: us.accuratenetworkchecker.ir
   tls: false
   type: hysteria2
-- name: 10|@prrofile_purple | ViP ⚡
+- name: '10|@prrofile_purple | ViP '
   obfs: salamander
   obfs-password: Telegram@vpnjey
   password: Telegram
@@ -188,7 +195,7 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: '10|@OutlineReleasedKey #1'
+- name: '10|@OutlineReleasedKey #2'
   password: ZdckBHkteo9SFxcbcz7dVPw1
   port: 34433
   server: sync.lvregina.top
@@ -225,7 +232,7 @@ proxies:
   sni: api.kermanshahi.org
   tls: false
   type: hysteria2
-- name: '10|@OutlineReleasedKey #2'
+- name: '10|@OutlineReleasedKey #3'
   password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
   port: 443
   server: 31.58.118.183
@@ -233,20 +240,20 @@ proxies:
   sni: dc1.evilnet.lat
   tls: false
   type: hysteria2
-- name: '10|@OutlineReleasedKey #3'
+- name: '10|@OutlineReleasedKey #4'
   password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
   port: 443
   server: dc1.evilnet.lat
   tls: false
   type: hysteria2
-- name: '10|@OutlineReleasedKey #4'
+- name: '10|@OutlineReleasedKey #5'
   password: d4ca9415f0eac7897472e1e5b86d2e96
   port: 443
   server: promo.betust.net
   skip-cert-verify: true
   tls: false
   type: hysteria2
-- name: '10|@OutlineReleasedKey #5'
+- name: '10|@OutlineReleasedKey #6'
   password: d4ca9415f0eac7897472e1e5b86d2e96
   port: 443
   server: promo.betust.net
@@ -256,11 +263,25 @@ proxies:
   type: hysteria2
 - alpn:
   - h3
-  name: '10|@OutlineReleasedKey #6'
+  name: '10|@OutlineReleasedKey #7'
   password: ff7af332-575f-4078-b4cc-0c6945a90fa6
   port: 443
   server: 66.90.116.144
   sni: app.streamru30.net
+  tls: false
+  type: hysteria2
+- alpn:
+  - h2
+  - http/1.1
+  - h3
+  fingerprint: chrome
+  name: 10|245999 | ⚡️Telegram = t.me/SOS...
+  obfs: salamander
+  obfs-password: uc2o7jf2x4v7ftp7
+  password: nugyyys07r3jmobg
+  port: 49279
+  server: dehs5rob.easyiran.org
+  sni: dehs5rob.easyiran.org
   tls: false
   type: hysteria2
 - name: '10|@confiig_hub #1'
@@ -1011,95 +1032,97 @@ proxy-groups:
 - interval: 300
   name: ♻ 自动选择
   proxies: &id001
-  - 14|TW_speednode_0026
-  - 10|245706 | Telegram = t.me/SOSke...
-  - 13|美国|@ripaojiedian
+  - 10|@EXPRESSVPN_420
+  - '10|@OutlineReleasedKey #1'
+  - 12|🇹🇼 台湾3|@ripaojiedian
+  - 14|DK_speednode_0005
+  - 14|IE_speednode_0010
+  - 12|🇭🇰 香港|@ripaojiedian
+  - 14|NL_speednode_0021
+  - 10|@OutlineReleasedKey
+  - '10|@OutlineReleasedKey #7'
+  - 14|DE_speednode_0003
+  - 10|@vmesskhodam
+  - 10| @prrofile_purple (تلگرام)
+  - 12|🇹🇼 台湾2|@ripaojiedian
+  - 10|🚹100@v2ray_configs_pools
+  - 14|NL_speednode_0016
   - 12|🇯🇵 日本6|@ripaojiedian
+  - 14|US_speednode_0027
+  - 12,13|印度|@ripaojiedian
+  - '10|Telegram@vpnjey #8'
+  - 10|@KAFING_2
   - 12|🇯🇵 日本3|@ripaojiedian
+  - 12|🇯🇵 日本1|@ripaojiedian
+  - 14|GB_speednode_0008
+  - '10|Telegram@vpnjey #18'
+  - 13|美国1|@ripaojiedian
+  - 13|美国2|@ripaojiedian
+  - 12|🇯🇵 日本|@ripaojiedian
+  - '10|@OutlineReleasedKey #2'
+  - '10|Telegram@vpnjey #10'
+  - 14|DK_speednode_0004
+  - 14|NL_speednode_0022
+  - 10|@canfingV2rayNG
+  - 14|DK_speednode_0006
+  - 12,13|香港2|@ripaojiedian
+  - 12|🇺🇸 美国3|@ripaojiedian
+  - 10|Telegram:@v2rayng3
+  - '10|Telegram@vpnjey #4'
+  - '10|@OutlineReleasedKey #4'
+  - 14|RO_speednode_0024
+  - 12|🇺🇸 美国1|@ripaojiedian
+  - 14|IE_speednode_0009
+  - 13|日本2|@ripaojiedian
+  - 14|BR_speednode_0002
+  - 14|NN_speednode_0023
+  - 10|@B2Hub
+  - 14|NL_speednode_0014
+  - 14|TW_speednode_0026
+  - '10|@confiig_hub #1'
+  - 14|NL_speednode_0019
+  - 10|245999 | ⚡️Telegram = t.me/SOS...
+  - 13|日本|@ripaojiedian
   - 14|NL_speednode_0020
   - 14|FR_speednode_0007
-  - 12|🇯🇵 日本1|@ripaojiedian
-  - 14|DK_speednode_0006
-  - 13|日本|@ripaojiedian
-  - '10|@confiig_hub #1'
-  - '10|Telegram@vpnjey #8'
-  - 12,13|台湾1|@ripaojiedian
-  - 12|🇯🇵 日本|@ripaojiedian
-  - 12,13|印度|@ripaojiedian
-  - 10|🚹100@v2ray_configs_pools
-  - 12|🇭🇰 香港|@ripaojiedian
-  - 13|美国3|@ripaojiedian
-  - 10| @prrofile_purple (تلگرام)
-  - 12,13|香港2|@ripaojiedian
-  - 14|DK_speednode_0005
-  - 10|97@v2ray_configs_pools
-  - 14|NL_speednode_0022
-  - 12,13|新加坡|@ripaojiedian
-  - 10|@OutlineReleasedKey
-  - 14|BE_speednode_0001
-  - 10|@KAFING_2
-  - '10|Telegram@vpnjey #4'
-  - 13|日本6|@ripaojiedian
-  - 10|@EXPRESSVPN_420
-  - 14|NL_speednode_0014
-  - 14|NL_speednode_0015
-  - 12|🇺🇸 美国1|@ripaojiedian
-  - '10|Telegram@vpnjey #14'
-  - '10|@OutlineReleasedKey #6'
-  - 14|BR_speednode_0002
-  - 12|🇹🇼 台湾3|@ripaojiedian
-  - 12|🇯🇵 日本2|@ripaojiedian
-  - 10|@vmesskhodam
-  - 10|+@Azarakhsh_Proxy+
-  - 14|US_speednode_0027
-  - 14|GB_speednode_0008
-  - 12|🇯🇵 日本5|@ripaojiedian
-  - 14|RO_speednode_0024
-  - 12|🇺🇸 美国3|@ripaojiedian
-  - 13|日本1|@ripaojiedian
-  - 12|🇹🇼 台湾|@ripaojiedian
-  - 14|IE_speednode_0010
-  - 10|Telegram:@v2rayng3
-  - 12|🇺🇸 美国2|@ripaojiedian
-  - '10|Telegram@vpnjey #10'
-  - 14|NN_speednode_0023
-  - 12,13|香港3|@ripaojiedian
-  - 13|美国1|@ripaojiedian
-  - 10|@VPsave
-  - '10|@OutlineReleasedKey #5'
-  - 13|日本4|@ripaojiedian
-  - '10|@VPsave #2'
-  - 10|@prrofile_purple | ViP ⚡
-  - 14|IE_speednode_0009
   - 14|NL_speednode_0018
-  - 14|DE_speednode_0003
-  - '10|Telegram@vpnjey #16'
-  - 13|日本2|@ripaojiedian
-  - '10|Telegram@vpnjey #18'
-  - '10|Telegram@vpnjey #2'
-  - 13|日本5|@ripaojiedian
-  - '10|@OutlineReleasedKey #2'
-  - '10|@OutlineReleasedKey #4'
   - '10|@KAFING_2 #2'
-  - '10|Telegram@vpnjey #6'
-  - 14|NL_speednode_0016
-  - 10|@B2Hub
-  - 10|Telegram@vpnjey
-  - 12|🇹🇼 台湾2|@ripaojiedian
-  - 9|🇸🇬 16@exclavevpn
-  - '10|@OutlineReleasedKey #1'
-  - 10|@appsooner ا ا ️
-  - 14|NL_speednode_0021
-  - 13|美国2|@ripaojiedian
-  - 13|日本3|@ripaojiedian
-  - 14|NL_speednode_0019
-  - 14|DK_speednode_0004
-  - 12|🇺🇸 美国|@ripaojiedian
-  - 12|🇯🇵 日本4|@ripaojiedian
-  - '10|@OutlineReleasedKey #3'
   - '10|Telegram@vpnjey #12'
+  - '10|@OutlineReleasedKey #3'
+  - 13|日本1|@ripaojiedian
   - 9|15@exclavevpn
+  - 12|🇹🇼 台湾|@ripaojiedian
+  - '10|Telegram@vpnjey #16'
+  - 13|日本3|@ripaojiedian
+  - 12,13|香港3|@ripaojiedian
+  - 10|Telegram@vpnjey
+  - 10|97@v2ray_configs_pools
+  - 13|美国3|@ripaojiedian
+  - 12|🇯🇵 日本4|@ripaojiedian
+  - 10|+@Azarakhsh_Proxy+
+  - 12,13|台湾1|@ripaojiedian
+  - 12|🇯🇵 日本5|@ripaojiedian
+  - 14|NL_speednode_0015
+  - '10|Telegram@vpnjey #2'
+  - 9|🇸🇬 16@exclavevpn
+  - '10|@appsooner ا ا '
   - 14|NL_speednode_0017
+  - '10|Telegram@vpnjey #14'
+  - 10|@VPsave
+  - 12|🇺🇸 美国2|@ripaojiedian
+  - 12,13|新加坡|@ripaojiedian
+  - 13|日本5|@ripaojiedian
+  - 13|日本6|@ripaojiedian
+  - '10|@OutlineReleasedKey #6'
+  - 13|日本4|@ripaojiedian
+  - 13|美国|@ripaojiedian
+  - 12|🇯🇵 日本2|@ripaojiedian
+  - '10|@VPsave #2'
+  - 12|🇺🇸 美国|@ripaojiedian
+  - 14|BE_speednode_0001
+  - '10|@prrofile_purple | ViP '
+  - '10|Telegram@vpnjey #6'
+  - '10|@OutlineReleasedKey #5'
   type: fallback
   url: https://www.google.com/
 - interval: 300
