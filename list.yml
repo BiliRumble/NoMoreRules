@@ -1,4 +1,4 @@
-# Update: 2026-12-20 07:37
+# Update: 2026-12-20 10:44
 allow-lan: false
 dns:
   enable: true
@@ -18,7 +18,7 @@ log-level: warning
 mixed-port: 7890
 mode: rule
 proxies:
-- name: 12,13|台湾1|@ripaojiedian
+- name: 11,12|台湾1|@ripaojiedian
   network: tcp
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
@@ -29,7 +29,7 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: 12|🇯🇵 日本6|@ripaojiedian
+  name: 11|🇯🇵 日本6|@ripaojiedian
   port: 11371
   server: 82.47.148.33
   servername: xmfhlpy.com
@@ -40,7 +40,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 13|日本6|@ripaojiedian
+  name: 12|日本6|@ripaojiedian
   network: tcp
   port: '11371'
   server: 82.47.148.33
@@ -59,9 +59,9 @@ proxy-groups:
 - interval: 300
   name: ♻ 自动选择
   proxies: &id001
-  - 12|🇯🇵 日本6|@ripaojiedian
-  - 13|日本6|@ripaojiedian
-  - 12,13|台湾1|@ripaojiedian
+  - 11,12|台湾1|@ripaojiedian
+  - 12|日本6|@ripaojiedian
+  - 11|🇯🇵 日本6|@ripaojiedian
   type: fallback
   url: https://www.google.com/
 - interval: 300
