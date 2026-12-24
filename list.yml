@@ -1,4 +1,4 @@
-# Update: 2026-12-24 08:59
+# Update: 2026-12-24 17:36
 allow-lan: false
 dns:
   enable: true
@@ -76,10 +76,10 @@ proxy-groups:
   name: ♻ 自动选择
   proxies: &id001
   - 12,13|台湾1|@ripaojiedian
-  - 12|🇺🇸 美国4|@ripaojiedian
   - 13|美国4|@ripaojiedian
-  - 12,13|香港|@ripaojiedian
   - 12|🇺🇸 美国5|@ripaojiedian
+  - 12,13|香港|@ripaojiedian
+  - 12|🇺🇸 美国4|@ripaojiedian
   type: fallback
   url: https://www.google.com/
 - interval: 300
