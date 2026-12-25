@@ -1,4 +1,4 @@
-# Update: 2026-12-25 08:56
+# Update: 2026-12-25 17:39
 allow-lan: false
 dns:
   enable: true
@@ -85,6 +85,21 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 14|JP_speednode_0046
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: sclass-c2.catcat321.com
+  skip-cert-verify: false
+  sni: hk.catxstar.com
+  type: trojan
+  udp: true
+- name: 14|JP_speednode_0047
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: sclass-c2.catcat321.com
+  skip-cert-verify: true
+  type: trojan
+  udp: true
 proxy-groups:
 - name: 🚀 选择代理
   proxies:
@@ -96,13 +111,15 @@ proxy-groups:
 - interval: 300
   name: ♻ 自动选择
   proxies: &id001
-  - 12|🇸🇬 新加坡2|@ripaojiedian
-  - 13|美国4|@ripaojiedian
-  - 12|🇸🇬 新加坡|@ripaojiedian 2
-  - 12,13|台湾1|@ripaojiedian
-  - 12,13|美国5|@ripaojiedian
+  - 14|JP_speednode_0047
+  - 14|JP_speednode_0046
   - 12|🇺🇸 美国4|@ripaojiedian
   - '13|新加坡|@ripaojiedian #1'
+  - 12|🇸🇬 新加坡2|@ripaojiedian
+  - 12,13|美国5|@ripaojiedian
+  - 13|美国4|@ripaojiedian
+  - 12,13|台湾1|@ripaojiedian
+  - 12|🇸🇬 新加坡|@ripaojiedian 2
   type: fallback
   url: https://www.google.com/
 - interval: 300
