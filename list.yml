@@ -1,4 +1,4 @@
-# Update: 2026-12-26 17:13
+# Update: 2026-12-27 01:05
 allow-lan: false
 dns:
   enable: true
@@ -101,14 +101,14 @@ proxy-groups:
 - interval: 300
   name: ♻ 自动选择
   proxies: &id001
-  - 12,13|台湾1|@ripaojiedian
-  - 12,13|美国5|@ripaojiedian
-  - 12|🇺🇸 美国4|@ripaojiedian
-  - 14|JP_speednode_0046
-  - 12|🇸🇬 新加坡|@ripaojiedian 2
-  - 13|美国4|@ripaojiedian
-  - 14|JP_speednode_0047
   - 12|🇸🇬 新加坡2|@ripaojiedian
+  - 12|🇺🇸 美国4|@ripaojiedian
+  - 12,13|美国5|@ripaojiedian
+  - 14|JP_speednode_0047
+  - 12|🇸🇬 新加坡|@ripaojiedian 2
+  - 14|JP_speednode_0046
+  - 13|美国4|@ripaojiedian
+  - 12,13|台湾1|@ripaojiedian
   type: fallback
   url: https://www.google.com/
 - interval: 300
