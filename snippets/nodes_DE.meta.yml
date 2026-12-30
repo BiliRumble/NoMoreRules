@@ -1,7 +1,7 @@
 proxies:
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 12,13|德国2|@ripaojiedian
+  name: 12|🇩🇪 德国2|@ripaojiedian
   network: tcp
   port: 443
   reality-opts:
@@ -11,13 +11,13 @@ proxies:
   servername: www.ubuntu.com
   skip-cert-verify: true
   tfo: false
-  tls: false
+  tls: true
   type: vless
   udp: true
   uuid: 47ac34ba-cbf3-42c0-8c36-8d43bab5df6a
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 12,13|德国|@ripaojiedian
+  name: 12|🇩🇪 德国|@ripaojiedian
   network: tcp
   port: 34038
   server: prem-n1.go-cdn.dev

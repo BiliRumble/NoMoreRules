@@ -1,4 +1,4 @@
-# Update: 2026-12-30 05:38
+# Update: 2026-12-30 12:01
 allow-lan: false
 dns:
   enable: true
@@ -18,8 +18,7 @@ log-level: warning
 mixed-port: 7890
 mode: rule
 proxies:
-- name: 12,13|美国5|@ripaojiedian
-  network: tcp
+- name: 12|🇺🇸 美国5|@ripaojiedian
   password: fa44af33-4a12-4967-838a-23cbf2c1b21f
   port: 22301
   server: 38.106.19.247
@@ -40,18 +39,6 @@ proxies:
     headers:
       Host: zhilegelian444.bpca2026.top
     path: /images
-- name: 13|台湾2|@ripaojiedian
-  network: ws
-  password: 9efd3f19-c7cb-4fa9-8d66-0598043597dc
-  port: 443
-  server: zhilegelian444.bpca2026.top
-  skip-cert-verify: true
-  sni: zhilegelian444.bpca2026.top
-  type: trojan
-  ws-opts:
-    headers:
-      Host: zhilegelian444.bpca2026.top
-    path: '%2Fimages'
 - name: 14|JP_speednode_0046
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
@@ -78,11 +65,10 @@ proxy-groups:
 - interval: 300
   name: ♻ 自动选择
   proxies: &id001
-  - 13|台湾2|@ripaojiedian
-  - 14|JP_speednode_0047
-  - 12,13|美国5|@ripaojiedian
   - 14|JP_speednode_0046
+  - 14|JP_speednode_0047
   - 12|🇹🇼 台湾2|@ripaojiedian
+  - 12|🇺🇸 美国5|@ripaojiedian
   type: fallback
   url: https://www.google.com/
 - interval: 300
