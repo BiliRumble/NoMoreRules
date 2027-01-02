@@ -1,4 +1,4 @@
-# Update: 2027-01-02 03:11
+# Update: 2027-01-02 09:45
 allow-lan: false
 dns:
   enable: true
@@ -302,63 +302,6 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: 12|🇺🇸 美国|@ripaojiedian
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: rzeXNEmuocvPVMnmettRsJbHQGjQGaZoH7jNw_3GUD8
-    short-id: 4bf84b30
-  server: 172.235.51.71
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3c17ead6-201a-4fba-8246-6327b911a1be
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: /ws
-    v2ray-http-upgrade: false
-- name: 12|🇺🇸 美国2|@ripaojiedian
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: eHN-Pl9ZQX_SHlIYSUWV-YF4BHDo2d2zKRC4FPF-HTU
-    short-id: 0c2ca327
-  server: 172.235.50.209
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 1d53bb9d-5c26-4706-b067-a09df0d22578
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: /ws
-    v2ray-http-upgrade: false
-- name: 12|🇺🇸 美国3|@ripaojiedian
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: iAXj0LmuJ05ItYqh_TMhR8Neydo9yb1gP2LyPds1EBU
-    short-id: 9ff1b261
-  server: 172.233.137.94
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 12977668-4261-42cb-b781-46cfa7f91689
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: /ws
-    v2ray-http-upgrade: false
 - name: 12|🇯🇵 日本4|@ripaojiedian
   network: ws
   port: 443
@@ -473,13 +416,6 @@ proxies:
       Host: itunes.apple.com
     path: /ws
     v2ray-http-upgrade: false
-- cipher: chacha20-ietf-poly1305
-  name: 12|🇩🇪 德国|@ripaojiedian
-  password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
-  port: 443
-  server: a-3f5364904830.cuivert.ir
-  type: ss
-  udp: true
 - name: 12|🇺🇸 美国1|@ripaojiedian
   network: ws
   port: 443
@@ -532,66 +468,6 @@ proxies:
     headers:
       Host: guanwang.awsno.com
     path: /hls/cctv5phd.m3u8
-- flow: xtls-rprx-vision
-  name: 12,13|香港|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
-    short-id: c6b71ca78e0b8edf
-  server: 191.223.39.205
-  servername: www.17173.com
-  skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: b6f850f8-9e07-49e4-82bb-4d0cc0cd6a01
-- flow: xtls-rprx-vision
-  name: 12,13|日本6|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: L2PXlm7SPJfrbtRYr_AFKBurqhnI3K8HCRa9udBgcxw
-    short-id: 6fe1b8edbe2e29e7
-  server: 172.81.96.16
-  servername: www.17173.com
-  skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: 6130c65b-4c30-4837-986e-bcbafed14344
-- flow: xtls-rprx-vision
-  name: 12,13|韩国|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU
-    short-id: bd4d01addd9e9d51
-  server: 107.149.126.51
-  servername: www.17173.com
-  skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: 52d0b94b-dc57-4344-9376-4d7c74dde267
-- flow: xtls-rprx-vision
-  name: 12,13|台湾|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: k-AA9X2MUfS1okFJce-5Cxv8FR3Jg0WwCpM8rs8Ul1M
-    short-id: 664f6c2dcbea3b3d
-  server: 104.192.82.14
-  servername: www.apple.com
-  skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: ce230b1c-49bf-4768-a504-bfef48cbf689
 - alterId: 0
   cipher: auto
   name: 12,13|美国5|@ripaojiedian
@@ -608,54 +484,73 @@ proxies:
     headers:
       Host: guanwang.awsno.com
     path: /hls/cctv5phd.m3u8
-- flow: ''
-  name: 13|美国|@ripaojiedian
+- alpn:
+  - http/1.1
+  client-fingerprint: firefox
+  name: 12|🇩🇪 德国|@ripaojiedian
   network: ws
-  port: 443
-  reality-opts:
-    public-key: rzeXNEmuocvPVMnmettRsJbHQGjQGaZoH7jNw_3GUD8
-    short-id: 4bf84b30
-  server: 172.235.51.71
-  servername: itunes.apple.com
-  tls: false
+  port: 8111
+  server: 94.103.90.148
+  servername: cascade-va304.axolab.org
+  skip-cert-verify: true
+  tfo: false
+  tls: true
   type: vless
-  uuid: 3c17ead6-201a-4fba-8246-6327b911a1be
+  udp: true
+  uuid: 368f7f2a-6d52-44ad-88a4-da5a8f6c29f7
   ws-opts:
     headers:
-      Host: itunes.apple.com
-    path: '%2Fws'
-- flow: ''
-  name: 13|美国2|@ripaojiedian
+      Host: cascade-va304.axolab.org
+    path: /pilot-ws
+    v2ray-http-upgrade: false
+- name: 12|🇨🇦 加拿大|@ripaojiedian
   network: ws
   port: 443
-  reality-opts:
-    public-key: eHN-Pl9ZQX_SHlIYSUWV-YF4BHDo2d2zKRC4FPF-HTU
-    short-id: 0c2ca327
-  server: 172.235.50.209
-  servername: itunes.apple.com
-  tls: false
+  server: anecdotal-part.video-streams.org
+  servername: anecdotal-part.video-streams.org
+  skip-cert-verify: true
+  tfo: false
+  tls: true
   type: vless
-  uuid: 1d53bb9d-5c26-4706-b067-a09df0d22578
+  udp: true
+  uuid: 90e2a611-00c9-48b5-b101-7e0fc7a77438
   ws-opts:
     headers:
-      Host: itunes.apple.com
-    path: '%2Fws'
-- flow: ''
-  name: 13|美国3|@ripaojiedian
+      Host: anecdotal-part.video-streams.org
+    path: /ws
+    v2ray-http-upgrade: false
+- name: 12|🇬🇧 英国|@ripaojiedian
+  network: ws
+  port: 7443
+  server: 201.24.113.15
+  servername: rockdash113.argonaft2.online
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 69d4ab17-6127-4dd2-a5da-b583f29c1993
+  ws-opts:
+    headers:
+      Host: rockdash113.argonaft2.online
+    path: /api
+    v2ray-http-upgrade: false
+- name: 12|🇲🇾 马来西亚|@ripaojiedian
   network: ws
   port: 443
-  reality-opts:
-    public-key: iAXj0LmuJ05ItYqh_TMhR8Neydo9yb1gP2LyPds1EBU
-    short-id: 9ff1b261
-  server: 172.233.137.94
-  servername: itunes.apple.com
-  tls: false
+  server: barbered-mattocks.video-streams.org
+  servername: barbered-mattocks.video-streams.org
+  skip-cert-verify: true
+  tfo: false
+  tls: true
   type: vless
-  uuid: 12977668-4261-42cb-b781-46cfa7f91689
+  udp: true
+  uuid: 90e2a611-00c9-48b5-b101-7e0fc7a77438
   ws-opts:
     headers:
-      Host: itunes.apple.com
-    path: '%2Fws'
+      Host: barbered-mattocks.video-streams.org
+    path: /ws
+    v2ray-http-upgrade: false
 - flow: ''
   name: 13|日本4|@ripaojiedian
   network: ws
@@ -783,6 +678,65 @@ proxies:
     headers:
       Host: firefly-free-nodes.pages.dev
     path: '%2F'
+- alpn:
+  - http/1.1
+  client-fingerprint: firefox
+  flow: ''
+  name: 13|德国|@ripaojiedian
+  network: ws
+  port: 8111
+  server: 94.103.90.148
+  servername: cascade-va304.axolab.org
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  uuid: 368f7f2a-6d52-44ad-88a4-da5a8f6c29f7
+  ws-opts:
+    headers:
+      Host: cascade-va304.axolab.org
+    path: '%2Fpilot-ws'
+- flow: ''
+  name: 13|加拿大|@ripaojiedian
+  network: ws
+  port: 443
+  server: anecdotal-part.video-streams.org
+  servername: anecdotal-part.video-streams.org
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  uuid: 90e2a611-00c9-48b5-b101-7e0fc7a77438
+  ws-opts:
+    headers:
+      Host: anecdotal-part.video-streams.org
+    path: '%2Fws'
+- flow: ''
+  name: '13|🇬🇧 英国|@ripaojiedian #1'
+  network: ws
+  port: 7443
+  server: 201.24.113.15
+  servername: rockdash113.argonaft2.online
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  uuid: 69d4ab17-6127-4dd2-a5da-b583f29c1993
+  ws-opts:
+    headers:
+      Host: rockdash113.argonaft2.online
+    path: '%2Fapi'
+- flow: ''
+  name: 13|马来西亚|@ripaojiedian
+  network: ws
+  port: 443
+  server: barbered-mattocks.video-streams.org
+  servername: barbered-mattocks.video-streams.org
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  uuid: 90e2a611-00c9-48b5-b101-7e0fc7a77438
+  ws-opts:
+    headers:
+      Host: barbered-mattocks.video-streams.org
+    path: '%2Fws'
 - name: 14|DE_speednode_0001
   port: 443
   server: 213.109.163.119
@@ -1853,198 +1807,195 @@ proxy-groups:
 - interval: 300
   name: ♻ 自动选择
   proxies: &id001
-  - 14|RO_speednode_0038
+  - 14|RO_speednode_0047
+  - 14|NL_speednode_0019
+  - 13|日本3|@ripaojiedian
+  - 13|日本2|@ripaojiedian
+  - 14|US_speednode_0069
+  - 14|US_speednode_0128
+  - 14|US_speednode_0142
+  - 14|NL_speednode_0030
   - 10|@EXPRESSVPN_420
-  - 13|日本5|@ripaojiedian
-  - 13|日本1|@ripaojiedian
-  - 14|RO_speednode_0058
-  - 10|🚹100@v2ray_configs_pools
-  - 14|RO_speednode_0043
-  - 14|US_speednode_0080
-  - 14|US_speednode_0123
-  - 14|DK_speednode_0004
-  - 14|NL_speednode_0013
-  - 14|RO_speednode_0049
+  - 14|RO_speednode_0051
+  - 14|RO_speednode_0056
+  - 14|US_speednode_0138
+  - 14|US_speednode_0125
+  - 14|RO_speednode_0057
+  - 14|US_speednode_0121
+  - '10|Telegram@vpnjey #8'
+  - 12|🇰🇷 韩国2|@ripaojiedian
+  - 14|US_speednode_0105
+  - 14|US_speednode_0110
+  - 14|RO_speednode_0062
+  - 12|🇯🇵 日本4|@ripaojiedian
   - 14|RO_speednode_0054
-  - 12,13|美国4|@ripaojiedian
-  - 14|NL_speednode_0021
-  - 9|🇺🇸139909 | ⚡️Telegram = t.me/S...
-  - 14|RO_speednode_0065
-  - 14|DK_speednode_0006
-  - '10|@OutlineReleasedKey #3'
-  - 14|US_speednode_0127
-  - 14|US_speednode_0096
-  - 14|NL_speednode_0020
-  - 12,13|香港|@ripaojiedian
-  - 14|US_speednode_0070
-  - 14|US_speednode_0129
+  - 10|@OutlineReleasedKey
+  - 14|RO_speednode_0064
+  - 10|8@oneclickvpnkeys
+  - 12|🇬🇧 英国|@ripaojiedian
+  - 13|德国|@ripaojiedian
+  - 12|🇨🇦 加拿大|@ripaojiedian
+  - 14|US_speednode_0111
   - 14|RO_speednode_0063
-  - 14|RO_speednode_0041
-  - 14|US_speednode_0094
-  - 12|🇯🇵 日本3|@ripaojiedian
-  - 13|美国3|@ripaojiedian
-  - 14|DK_speednode_0005
-  - 14|US_speednode_0078
-  - 14|US_speednode_0097
-  - 14|US_speednode_0098
-  - 10|vpnbaz
-  - 14|DK_speednode_0007
-  - 14|RO_speednode_0045
-  - 14|US_speednode_0114
   - 14|US_speednode_0074
-  - 14|RO_speednode_0034
-  - 14|US_speednode_0153
+  - 14|US_speednode_0126
+  - 10|vpnbaz
+  - 14|US_speednode_0149
+  - 14|US_speednode_0132
+  - 14|US_speednode_0112
+  - 10|@KAFING_2
+  - 13|日本|@ripaojiedian
+  - 14|DK_speednode_0005
+  - 12|🇯🇵 日本5|@ripaojiedian
+  - 14|RO_speednode_0059
+  - 13|美国1|@ripaojiedian
+  - 13|日本1|@ripaojiedian
+  - 14|NL_speednode_0014
+  - 14|RO_speednode_0050
+  - 14|RO_speednode_0032
+  - 12|🇩🇪 德国|@ripaojiedian
   - 14|NL_speednode_0029
   - 14|DK_speednode_0008
-  - 14|US_speednode_0112
-  - 14|US_speednode_0099
-  - 14|RO_speednode_0064
-  - 13|日本|@ripaojiedian
-  - 12,13|日本6|@ripaojiedian
-  - '10|Telegram@vpnjey #10'
-  - '10|@OutlineReleasedKey #1'
-  - 14|RO_speednode_0060
-  - 14|US_speednode_0140
-  - 10|@WallWeb Enzonic  France Rouba...
-  - 12|🇰🇷 韩国2|@ripaojiedian
-  - 14|US_speednode_0117
-  - 14|RO_speednode_0055
-  - '10|Telegram@vpnjey #12'
-  - 14|NL_speednode_0030
-  - '10|@monix_shop8 '
-  - 14|US_speednode_0073
-  - 14|US_speednode_0134
-  - 14|US_speednode_0132
-  - 14|DK_speednode_0003
-  - 14|RO_speednode_0040
   - '10|Telegram@vpnjey #4'
-  - 14|US_speednode_0124
-  - 14|US_speednode_0106
-  - 14|RO_speednode_0037
-  - 14|US_speednode_0079
-  - 14|US_speednode_0145
-  - 14|NL_speednode_0012
-  - 12|🇯🇵 日本4|@ripaojiedian
-  - 12,13|韩国|@ripaojiedian
-  - 13|日本3|@ripaojiedian
-  - '10|@OutlineReleasedKey #2'
-  - 10|97@v2ray_configs_pools
-  - 14|RO_speednode_0057
-  - 14|DE_speednode_0001
-  - 13|美国|@ripaojiedian
-  - 14|US_speednode_0115
-  - '10|@OutlineReleasedKey #4'
-  - 12|🇩🇪 德国|@ripaojiedian
-  - 14|RO_speednode_0048
-  - 12|🇺🇸 美国2|@ripaojiedian
-  - 14|US_speednode_0092
-  - 14|US_speednode_0126
-  - 14|US_speednode_0116
-  - 14|US_speednode_0143
-  - 14|US_speednode_0149
-  - 10|Telegram:@v2rayng3
-  - 14|RO_speednode_0046
-  - 14|US_speednode_0118
-  - 12|🇯🇵 日本1|@ripaojiedian
-  - 14|FR_speednode_0010
-  - 14|US_speednode_0111
-  - 14|US_speednode_0141
-  - 14|RO_speednode_0056
-  - 14|US_speednode_0069
-  - 14|RO_speednode_0053
-  - 14|FR_speednode_0009
-  - 14|NL_speednode_0028
-  - 14|RO_speednode_0044
-  - 14|US_speednode_0104
-  - 12|🇯🇵 日本2|@ripaojiedian
-  - 14|US_speednode_0119
-  - 14|NL_speednode_0014
-  - 10|@zyzzzoao
-  - 12|🇺🇸 美国|@ripaojiedian
-  - 13|美国1|@ripaojiedian
-  - 14|US_speednode_0128
-  - 14|NL_speednode_0018
-  - 14|US_speednode_0146
-  - 14|US_speednode_0103
-  - 14|US_speednode_0144
-  - 13|韩国2|@ripaojiedian
-  - 14|US_speednode_0067
-  - 14|NL_speednode_0019
-  - 14|NL_speednode_0024
-  - 14|US_speednode_0148
-  - 12,13|台湾|@ripaojiedian
-  - 14|US_speednode_0101
-  - '10|Telegram@vpnjey #14'
-  - 14|US_speednode_0133
-  - 12|🇯🇵 日本|@ripaojiedian
-  - 14|US_speednode_0139
-  - 14|RO_speednode_0050
-  - '10|@confiig_hub #1'
-  - 14|US_speednode_0105
-  - 10|@WallWeb Enzonic 🇫🇷 France Rou...
-  - 14|NL_speednode_0023
-  - 14|NL_speednode_0025
-  - 14|NL_speednode_0031
-  - 14|RO_speednode_0036
-  - 14|US_speednode_0151
-  - 10|@KAFING_2
-  - 14|US_speednode_0121
-  - '10|@KAFING_2 #2'
-  - 10|8@oneclickvpnkeys
-  - 14|RO_speednode_0033
-  - 10|@OutlineReleasedKey
-  - 14|US_speednode_0093
-  - 14|US_speednode_0130
-  - 14|NL_speednode_0017
-  - '10|Telegram@vpnjey #8'
-  - 14|US_speednode_0066
-  - 14|US_speednode_0109
-  - 10|+@Azarakhsh_Proxy+
-  - 14|DE_speednode_0002
-  - '10|Telegram@vpnjey #2'
-  - 13|日本2|@ripaojiedian
-  - 14|RO_speednode_0059
-  - '10|Telegram@vpnjey #6'
-  - 14|US_speednode_0120
-  - 14|NL_speednode_0016
+  - 14|RO_speednode_0060
+  - 12|🇯🇵 日本3|@ripaojiedian
+  - 12|🇲🇾 马来西亚|@ripaojiedian
+  - 14|NL_speednode_0020
   - 14|US_speednode_0068
-  - 14|US_speednode_0152
-  - 14|NL_speednode_0022
-  - 14|RO_speednode_0052
-  - 14|RO_speednode_0042
-  - 14|US_speednode_0138
-  - 10|  [Telegram:tik7net_vpn]
-  - 14|RO_speednode_0032
-  - 14|US_speednode_0076
-  - 14|RO_speednode_0039
-  - '10|@prrofile_purple | ViP '
-  - 12,13|美国5|@ripaojiedian
-  - 14|NL_speednode_0027
-  - 14|US_speednode_0122
-  - 14|US_speednode_0110
-  - 14|RO_speednode_0047
-  - 14|RO_speednode_0051
-  - 14|NL_speednode_0026
-  - 14|US_speednode_0100
-  - 14|US_speednode_0137
-  - 12|🇺🇸 美国1|@ripaojiedian
-  - 14|US_speednode_0075
+  - '10|Telegram@vpnjey #12'
+  - 14|RO_speednode_0044
+  - 14|US_speednode_0109
   - 14|RO_speednode_0035
-  - 14|US_speednode_0102
-  - 14|RO_speednode_0061
-  - 14|US_speednode_0147
-  - 14|US_speednode_0090
-  - 10|Telegram@vpnjey
-  - 14|NL_speednode_0015
-  - 14|RO_speednode_0062
-  - 14|US_speednode_0071
-  - 12|🇺🇸 美国3|@ripaojiedian
+  - 9|🇺🇸139909 | ⚡️Telegram = t.me/S...
+  - 10|+@Azarakhsh_Proxy+
+  - 14|DK_speednode_0003
+  - 14|RO_speednode_0049
+  - 14|DK_speednode_0004
+  - '10|@monix_shop8 '
+  - 10|Telegram:@v2rayng3
+  - 14|US_speednode_0104
+  - 14|US_speednode_0079
+  - 10|🚹100@v2ray_configs_pools
+  - 14|US_speednode_0075
+  - 14|RO_speednode_0040
+  - 13|加拿大|@ripaojiedian
+  - 12|🇯🇵 日本1|@ripaojiedian
+  - 14|RO_speednode_0046
+  - 14|RO_speednode_0041
+  - 14|US_speednode_0122
+  - 14|NL_speednode_0013
+  - 14|US_speednode_0146
+  - 14|RO_speednode_0034
+  - 14|RO_speednode_0048
+  - 10|  [Telegram:tik7net_vpn]
+  - 14|RO_speednode_0039
+  - 14|US_speednode_0114
+  - 13|韩国2|@ripaojiedian
   - 13|日本4|@ripaojiedian
-  - 14|US_speednode_0142
+  - 14|NL_speednode_0026
+  - 14|US_speednode_0073
+  - 14|US_speednode_0116
+  - 14|NL_speednode_0021
+  - 14|US_speednode_0099
+  - 14|FR_speednode_0009
+  - 14|DE_speednode_0001
+  - 14|NL_speednode_0031
+  - 14|US_speednode_0070
+  - 14|RO_speednode_0052
+  - '10|Telegram@vpnjey #10'
+  - 14|NL_speednode_0015
+  - '10|@OutlineReleasedKey #1'
+  - 14|RO_speednode_0038
+  - 14|NL_speednode_0018
+  - 14|RO_speednode_0036
+  - 14|US_speednode_0098
+  - 14|NL_speednode_0017
+  - 12|🇯🇵 日本|@ripaojiedian
+  - 14|US_speednode_0148
+  - 14|US_speednode_0102
+  - 14|US_speednode_0115
+  - '10|@KAFING_2 #2'
+  - 14|RO_speednode_0033
+  - 14|US_speednode_0071
+  - 14|US_speednode_0130
+  - 14|US_speednode_0090
+  - '10|@OutlineReleasedKey #2'
+  - 12|🇯🇵 日本2|@ripaojiedian
+  - 14|FR_speednode_0010
+  - 14|NL_speednode_0012
+  - 14|US_speednode_0100
+  - 13|马来西亚|@ripaojiedian
+  - 14|DK_speednode_0007
+  - 14|NL_speednode_0023
+  - 14|US_speednode_0152
+  - 14|NL_speednode_0025
+  - 14|US_speednode_0117
+  - 14|RO_speednode_0043
+  - 14|US_speednode_0151
+  - '10|@prrofile_purple | ViP '
+  - 14|NL_speednode_0022
+  - 14|US_speednode_0144
+  - 14|US_speednode_0094
+  - 14|RO_speednode_0061
+  - 14|US_speednode_0076
+  - 14|US_speednode_0120
+  - 14|US_speednode_0066
+  - 10|Telegram@vpnjey
+  - 10|@WallWeb Enzonic 🇫🇷 France Rou...
+  - 14|US_speednode_0093
+  - 14|US_speednode_0139
+  - 14|RO_speednode_0055
+  - 14|US_speednode_0097
+  - '10|@OutlineReleasedKey #4'
+  - 10|@zyzzzoao
+  - 14|US_speednode_0127
+  - 14|US_speednode_0145
+  - 14|NL_speednode_0027
+  - 14|RO_speednode_0037
+  - 14|RO_speednode_0058
+  - 14|US_speednode_0123
+  - 14|US_speednode_0133
+  - 14|DK_speednode_0006
+  - '10|@OutlineReleasedKey #3'
+  - 14|RO_speednode_0053
+  - 14|US_speednode_0119
+  - 14|US_speednode_0137
+  - '10|Telegram@vpnjey #6'
+  - 12,13|美国5|@ripaojiedian
+  - 14|US_speednode_0080
+  - '13|🇬🇧 英国|@ripaojiedian #1'
+  - 14|NL_speednode_0028
+  - 14|RO_speednode_0065
+  - 13|日本5|@ripaojiedian
+  - 14|RO_speednode_0042
+  - 14|US_speednode_0141
+  - 14|US_speednode_0140
+  - 10|97@v2ray_configs_pools
+  - 14|US_speednode_0124
   - 14|US_speednode_0107
-  - 12|🇯🇵 日本5|@ripaojiedian
-  - 14|US_speednode_0125
-  - 13|美国2|@ripaojiedian
+  - 14|US_speednode_0153
+  - 14|RO_speednode_0045
+  - 14|US_speednode_0092
+  - 14|US_speednode_0129
+  - '10|Telegram@vpnjey #2'
+  - 14|DE_speednode_0002
+  - 14|US_speednode_0143
+  - 14|US_speednode_0147
+  - 12,13|美国4|@ripaojiedian
+  - 12|🇺🇸 美国1|@ripaojiedian
+  - 10|@WallWeb Enzonic  France Rouba...
+  - 14|US_speednode_0101
+  - 14|US_speednode_0096
+  - 14|US_speednode_0118
+  - 14|NL_speednode_0024
+  - 14|NL_speednode_0016
+  - 14|US_speednode_0078
+  - '10|@confiig_hub #1'
+  - 14|US_speednode_0067
+  - 14|US_speednode_0134
+  - '10|Telegram@vpnjey #14'
+  - 14|US_speednode_0103
+  - 14|US_speednode_0106
   type: fallback
   url: https://www.google.com/
 - interval: 300
@@ -2106,7 +2057,6 @@ proxy-groups:
   - 12|🇯🇵 日本2|@ripaojiedian
   - 12|🇯🇵 日本3|@ripaojiedian
   - 12|🇯🇵 日本5|@ripaojiedian
-  - 12,13|日本6|@ripaojiedian
   - 13|日本4|@ripaojiedian
   - 13|日本|@ripaojiedian
   - 13|日本1|@ripaojiedian
@@ -2117,15 +2067,9 @@ proxy-groups:
 - name: 🇺🇸 美国
   proxies:
   - 9|🇺🇸139909 | ⚡️Telegram = t.me/S...
-  - 12|🇺🇸 美国|@ripaojiedian
-  - 12|🇺🇸 美国2|@ripaojiedian
-  - 12|🇺🇸 美国3|@ripaojiedian
   - 12|🇺🇸 美国1|@ripaojiedian
   - 12,13|美国4|@ripaojiedian
   - 12,13|美国5|@ripaojiedian
-  - 13|美国|@ripaojiedian
-  - 13|美国2|@ripaojiedian
-  - 13|美国3|@ripaojiedian
   - 13|美国1|@ripaojiedian
   - 14|US_speednode_0066
   - 14|US_speednode_0067
@@ -2199,7 +2143,7 @@ proxy-groups:
   type: select
 - name: 🇨🇳 台湾
   proxies:
-  - 12,13|台湾|@ripaojiedian
+  - REJECT
   type: select
 - name: 🇨🇳 中国
   proxies:
@@ -2207,11 +2151,12 @@ proxy-groups:
   type: select
 - name: 🇭🇰 香港
   proxies:
-  - 12,13|香港|@ripaojiedian
+  - REJECT
   type: select
 - name: 🇨🇦 加拿大
   proxies:
-  - REJECT
+  - 12|🇨🇦 加拿大|@ripaojiedian
+  - 13|加拿大|@ripaojiedian
   type: select
 - name: 🇫🇷 法国
   proxies:
@@ -2225,12 +2170,12 @@ proxy-groups:
   type: select
 - name: 🇬🇧 英国
   proxies:
-  - REJECT
+  - 12|🇬🇧 英国|@ripaojiedian
+  - '13|🇬🇧 英国|@ripaojiedian #1'
   type: select
 - name: 🇰🇷 韩国
   proxies:
   - 12|🇰🇷 韩国2|@ripaojiedian
-  - 12,13|韩国|@ripaojiedian
   - 13|韩国2|@ripaojiedian
   type: select
 - name: 🇷🇺 俄罗斯
@@ -2240,6 +2185,7 @@ proxy-groups:
 - name: 🇩🇪 德国
   proxies:
   - 12|🇩🇪 德国|@ripaojiedian
+  - 13|德国|@ripaojiedian
   - 14|DE_speednode_0001
   - 14|DE_speednode_0002
   type: select
